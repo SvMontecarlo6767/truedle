@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08090a">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+  </script>
+  <script type="module" src="src/main.js"></script>
+</head>
+<body data-mode="atlas" data-screen="home">
+  <div id="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+
+    <header>
+      <h1><button id="logo" type="button" title="Back to start"></button></h1>
+      <button id="sound" type="button" aria-label="Music, sound and vibration"></button>
+    </header>
+
+    <main id="dock">
+      <section id="home" hidden>
+        <div id="tabs" role="group" aria-label="Game">
+          <button type="button" data-mode="atlas">ATLAS</button>
+          <button type="button" data-mode="archive">ARCHIVE</button>
+        </div>
+        <div class="folder">
+          <p id="cover-logo" aria-hidden="true"></p>
+          <h2 id="home-case"></h2>
+          <p id="home-date"></p>
+          <p id="home-note"></p>
+          <button id="start" class="primary" type="button">Start</button>
+          <div class="row">
+            <button id="open-files" class="quiet" type="button">Past cases</button>
+            <button class="quiet open-ranking" type="button">Ranking</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="play" hidden>
+        <article id="card" class="paper">
+          <div class="form-head"><span id="case"></span><span id="count"></span></div>
+          <p id="statement"></p>
+          <div id="finding" hidden>
+            <div id="stamp"></div>
+            <div class="finding">
+              <p id="verdict"></p>
+              <p id="score"></p>
+            </div>
+            <div class="note">
+              <p id="reveal"></p>
+              <p id="fact"></p>
+            </div>
+          </div>
+        </article>
+        <div id="answers">
+          <button class="answer true" type="button" data-answer="true"><i aria-hidden="true">✓</i>TRUE</button>
+          <button class="answer false" type="button" data-answer="false"><i aria-hidden="true">✗</i>FALSE</button>
+        </div>
+        <button id="next" class="primary" type="button" hidden></button>
+      </section>
+
+      <section id="result" hidden>
+        <div class="paper strip">
+          <div class="strip-head">
+            <p><span id="result-case"></span><br>CASE CLOSED</p>
+            <p id="points"></p>
+          </div>
+          <svg viewBox="0 0 600 128" preserveAspectRatio="none" aria-hidden="true"><path id="trace" pathLength="1"/></svg>
+          <ol id="marks"></ol>
+          <p id="result-note"></p>
+          <textarea id="link" rows="3" readonly hidden aria-label="Result to copy"></textarea>
+        </div>
+        <button id="share" class="primary" type="button">Share</button>
+        <div class="row">
+          <button id="back" class="quiet" type="button">Back to start</button>
+          <button class="quiet open-ranking" type="button">Ranking</button>
+          <button id="again" class="quiet dev" type="button">Again (dev)</button>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="files" class="paper" aria-labelledby="files-title">
+      <h2 id="files-title"></h2>
+      <div id="files-list"></div>
+      <button id="close-files" class="primary" type="button">Close</button>
+      <button id="reset" class="dev" type="button">Reset all progress (dev)</button>
+    </dialog>
+    <dialog id="ranking" class="paper" aria-labelledby="ranking-title">
+      <h2 id="ranking-title">Today's ranking</h2>
+      <p id="ranking-date"></p>
+      <form id="join">
+        <label for="name">Your nickname</label>
+        <div><input id="name" maxlength="16" required autocomplete="off" spellcheck="false"><button type="submit">Sign</button></div>
+        <p>Everyone can see your nickname and your scores. You cannot change it later.</p>
+      </form>
+      <div id="ranking-tabs" role="group" aria-label="Ranking">
+        <button type="button" data-field="atlas">Atlas</button>
+        <button type="button" data-field="archive">Archive</button>
+        <button type="button" data-field="total">Both</button>
+      </div>
+      <p id="ranking-note" role="status"></p>
+      <ol id="ranking-list"></ol>
+      <button id="close-ranking" class="primary" type="button">Close</button>
+    </dialog>
+    <p id="live" class="sr-only" role="status"></p>
+  </div>
+
+  <!-- Worn ink edge for the stamps -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <filter id="ink" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="4" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.7" result="holes"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.5" result="rough"/>
+      <feComposite in="rough" in2="holes" operator="in"/>
+    </filter>
+  </svg>
+</body>
+</html>

@@ -1,0 +1,1680 @@
+[
+  {
+    "mode": "atlas",
+    "date": "2026-12-05",
+    "caseNumber": 1,
+    "statements": [
+      {
+        "id": "atlas-001-1",
+        "text": "The first person born in Antarctica was born at a Chilean research base.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "It was an Argentine base: Emilio Palma was born at Esperanza Base in 1978.",
+        "funFact": "Only about a dozen people have ever been born in Antarctica.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Emilio_Palma",
+          "Life found under S Pole ice shelf"
+        ]
+      },
+      {
+        "id": "atlas-001-2",
+        "text": "The point in the ocean farthest from any land lies in the Indian Ocean.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Point Nemo lies in the South Pacific, about 2,700 km from the three nearest islands.",
+        "funFact": "It is named after Captain Nemo from Jules Verne’s novels.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Point_Nemo",
+          "https://oceanservice.noaa.gov/facts/nemo.html"
+        ]
+      },
+      {
+        "id": "atlas-001-3",
+        "text": "Most people in an Alaskan town live in the same 14-storey building.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "In Whittier, most residents live in Begich Towers, which also holds the post office and the police station.",
+        "funFact": "The only road into town runs through a one-lane tunnel shared with trains.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Whittier,_Alaska",
+          "https://www.cnn.com/interactive/2015/07/us/whittier-alaska-american-story/"
+        ]
+      },
+      {
+        "id": "atlas-001-4",
+        "text": "France spans more time zones than any other country.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "With its overseas territories, France covers 12 time zones.",
+        "funFact": "Russia, the largest country on Earth, has 11.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Time_in_France",
+          "https://www.timeanddate.com/time/zone/france"
+        ]
+      },
+      {
+        "id": "atlas-001-5",
+        "text": "There is a patch of land in Africa that neither neighbouring country wants.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Bir Tawil, between Egypt and Sudan, is claimed by neither, because of two conflicting border lines.",
+        "funFact": "Claiming it would mean giving up the much larger Halaib Triangle.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bir_Tawil",
+          "https://www.aljazeera.net/politics/2019/9/9/%d8%a7%d9%84%d8%ac%d8%a8%d9%84-%d8%a7%d9%84%d8%a3%d8%b5%d9%81%d8%b1-%d9%85%d9%85%d9%84%d9%83%d8%a9-%d8%aa%d8%a7%d8%a6%d9%87%d8%a9-%d8%a8%d9%8a%d9%86-%d9%85%d8%b5%d8%b1"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-06",
+    "caseNumber": 2,
+    "statements": [
+      {
+        "id": "atlas-002-1",
+        "text": "Lake Titicaca is the highest lake in the world.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It is often called the highest navigable lake. Many smaller lakes lie higher.",
+        "funFact": "It lies at about 3,800 m.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lake_Titicaca",
+          "https://whc.unesco.org/en/tentativelists/5080/"
+        ]
+      },
+      {
+        "id": "atlas-002-2",
+        "text": "Sudan has more pyramids than Egypt.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Sudan has around 200 to 255 Nubian pyramids, Egypt about 120.",
+        "funFact": "The Nubian pyramids are smaller and much steeper.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nubian_pyramids",
+          "https://www.nationalgeographic.com/travel/article/sudan-archaeology-pyramdis-kush-nubia"
+        ]
+      },
+      {
+        "id": "atlas-002-3",
+        "text": "In 2007, Swiss soldiers accidentally invaded Liechtenstein.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "A 170-man infantry unit got lost during a training exercise and walked 1.5 km over the border before turning back.",
+        "funFact": "Liechtenstein abolished its own army in 1868.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Liechtenstein",
+          "https://www.cbc.ca/news/world/not-so-precise-swiss-army-unit-mistakenly-invades-liechtenstein-1.658642"
+        ]
+      },
+      {
+        "id": "atlas-002-4",
+        "text": "Bolivia has a navy, even though it has no coast.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The Bolivian Navy patrols Lake Titicaca and the country’s rivers.",
+        "funFact": "Bolivia lost its coast to Chile in a war in the 1880s.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bolivian_Navy",
+          "https://www.wired.com/story/bolivian-navy/"
+        ]
+      },
+      {
+        "id": "atlas-002-5",
+        "text": "In 2011, Samoa skipped a whole day: Christmas Day never happened there.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "The skipped day was 30 December. Samoa jumped across the date line to share working days with Australia and New Zealand.",
+        "funFact": "It went straight from Thursday 29 to Saturday 31 December.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Time_in_Samoa",
+          "https://www.bbc.com/news/world-asia-16351377"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-07",
+    "caseNumber": 3,
+    "statements": [
+      {
+        "id": "atlas-003-1",
+        "text": "The summit of Mount Everest is made of rock that formed at the bottom of a sea.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Its top layer is limestone containing fossils of sea creatures.",
+        "funFact": "The rock was lifted up when India collided with Asia.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mount_Everest",
+          "Yin, C.-H., and S.-T. Kuo. 1978. \"Stratigraphy of the Mount Jolmo Langma and its north slope.\" Scientia Sinica. v. 5"
+        ]
+      },
+      {
+        "id": "atlas-003-2",
+        "text": "Kiribati lies in all four hemispheres at once.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It straddles both the equator and the 180th meridian.",
+        "funFact": "Its Line Islands are among the first places on Earth to see each new day.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kiribati",
+          "https://web.archive.org/web/20260116154044/https://www.cia.gov/the-world-factbook/countries/kiribati/"
+        ]
+      },
+      {
+        "id": "atlas-003-3",
+        "text": "A town in Canada has a jail for polar bears.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "In Churchill, bears that wander into town are held there before being flown out.",
+        "funFact": "Churchill calls itself the polar bear capital of the world.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Churchill,_Manitoba",
+          "https://www.npr.org/2013/02/02/170779528/the-inconvenient-truth-about-polar-bears"
+        ]
+      },
+      {
+        "id": "atlas-003-4",
+        "text": "Australia has a fence more than 5,000 km long to keep out kangaroos.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "The Dingo Fence, about 5,600 km long, keeps out wild dogs.",
+        "funFact": "It is one of the longest structures in the world.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dingo_Fence",
+          "https://www.theguardian.com/australia-news/article/2024/may/06/work-is-under-way-to-bridge-a-32km-gap-in-the-nsw-dog-fence-but-ecologists-say-it-should-be-taken-down"
+        ]
+      },
+      {
+        "id": "atlas-003-5",
+        "text": "Oslo is the northernmost capital city in the world.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Reykjavík lies further north, at about 64°N. Oslo lies at about 60°N.",
+        "funFact": "Helsinki lies further north than Oslo too.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+          "https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__mannfjoldi__2_byggdir__sveitarfelog/MAN02005.px/"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-08",
+    "caseNumber": 4,
+    "statements": [
+      {
+        "id": "atlas-004-1",
+        "text": "An Austrian village renamed itself in 2021 because tourists kept stealing its signs.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Its old name was Fucking. It is now called Fugging.",
+        "funFact": "Some signs were stolen within days of being put up.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fugging,_Upper_Austria",
+          "https://www.politico.eu/article/austrian-village-of-f-king-to-be-renamed-fugging/"
+        ]
+      },
+      {
+        "id": "atlas-004-2",
+        "text": "Ottawa is the coldest capital city in the world.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Ulaanbaatar in Mongolia is colder, with an average yearly temperature below 0 °C.",
+        "funFact": "Ottawa is still one of the coldest capitals.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ulaanbaatar",
+          "https://www.worldatlas.com/articles/the-coldest-capital-cities-in-the-world.html"
+        ]
+      },
+      {
+        "id": "atlas-004-3",
+        "text": "The Leaning Tower of Pisa leans a little more every year.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "Engineers straightened it by about 45 cm between 1993 and 2001, and it has been stable since.",
+        "funFact": "It started to lean during construction in the 12th century.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+          "http://content.time.com/time/magazine/article/0,9171,1000167,00.html"
+        ]
+      },
+      {
+        "id": "atlas-004-4",
+        "text": "Children in the US town of Point Roberts have to travel through Canada to get to secondary school.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The local school only goes up to third grade. Older pupils ride through Canada to Blaine, crossing the border four times a day.",
+        "funFact": "The town sits on the tip of a Canadian peninsula.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Point_Roberts,_Washington",
+          "https://www.bbc.com/travel/article/20191201-a-us-town-only-reached-through-canada"
+        ]
+      },
+      {
+        "id": "atlas-004-5",
+        "text": "Tuvalu earns a large part of its income from its internet address “.tv”.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Television and streaming companies pay to use the domain.",
+        "funFact": "Tuvalu has only about 11,000 inhabitants.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/.tv",
+          "https://www.tuvaluaudit.tv/wp-content/uploads/2019/04/FINALE-2019-NATIONAL-BUDGET_approved-by-Parliament_17Dec.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-09",
+    "caseNumber": 5,
+    "statements": [
+      {
+        "id": "atlas-005-1",
+        "text": "A single cattle farm in Australia is larger than Israel.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Anna Creek Station covers about 23,900 km². Israel covers about 22,000 km².",
+        "funFact": "It is the largest working cattle station in the world.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Anna_Creek_Station",
+          "https://www.williamscattlecompany.com.au/",
+          "https://en.wikipedia.org/wiki/Israel"
+        ]
+      },
+      {
+        "id": "atlas-005-2",
+        "text": "The summit of Mount Fuji is owned by a Buddhist temple.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The top of the mountain, from the 8th stage up, belongs to the grounds of a Shinto shrine.",
+        "funFact": "Fuji last erupted in 1707.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fujisan_Hong%C5%AB_Sengen_Taisha"
+        ]
+      },
+      {
+        "id": "atlas-005-3",
+        "text": "In an Australian mining town, many people live in houses dug underground.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "In Coober Pedy, underground homes called dugouts stay cool in the desert heat.",
+        "funFact": "The town produces much of the world’s opal.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Coober_Pedy",
+          "https://books.google.com/books/about/Irrititja_the_Past.html?id=8YZGMwEACAAJ"
+        ]
+      },
+      {
+        "id": "atlas-005-4",
+        "text": "The highest unclimbed mountain on Earth is in Bhutan, where climbing it is forbidden.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Gangkhar Puensum (about 7,570 m) may not be climbed, out of respect for local spirits.",
+        "funFact": "Bhutan banned climbing its highest peaks in the 1990s.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gangkhar_Puensum",
+          "http://peaklist.org/WWlists/ultras/everest.html"
+        ]
+      },
+      {
+        "id": "atlas-005-5",
+        "text": "Vatican City has its own airport.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Vatican City has only a heliport.",
+        "funFact": "It does have its own railway station.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vatican_City",
+          "https://www.sinfin.net/railways/world/vatican/vaticanrail.html#Origini"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-10",
+    "caseNumber": 6,
+    "statements": [
+      {
+        "id": "atlas-006-1",
+        "text": "Bhutan only allowed television in 1999.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Bhutan was one of the last countries to introduce TV and the internet.",
+        "funFact": "It measures national success in “Gross National Happiness”.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bhutan",
+          "http://ngm.nationalgeographic.com/2008/03/bhutan/larmer-text/2"
+        ]
+      },
+      {
+        "id": "atlas-006-2",
+        "text": "Christ the Redeemer in Rio is the tallest statue in the world.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It is 30 m tall. The Statue of Unity in India reaches 182 m.",
+        "funFact": "India finished it in 2018.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Statue_of_Unity",
+          "https://indianexpress.com/article/india/sardar-vallabhbhai-patel-statue-statue-of-unity-location-height-cost-facts-5425563/"
+        ]
+      },
+      {
+        "id": "atlas-006-3",
+        "text": "Russia rents a whole city in Mongolia for its space launches.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The city is Baikonur, in Kazakhstan, leased to Russia until 2050.",
+        "funFact": "Yuri Gagarin launched from there in 1961.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Baikonur",
+          "https://eurasianet.org/kazakhstan-russia-to-keep-using-baikonur-until-at-least-2050"
+        ]
+      },
+      {
+        "id": "atlas-006-4",
+        "text": "A tiny island on the border of Spain and France changes country every six months.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Pheasant Island is Spanish for half the year and French for the other half.",
+        "funFact": "It is the world’s smallest area ruled jointly by two countries.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pheasant_Island",
+          "https://www.oattravel.com/community/the-inside-scoop/trending-topics/trend-2-spg-pheasant-island"
+        ]
+      },
+      {
+        "id": "atlas-006-5",
+        "text": "The Dead Sea is getting deeper every year.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Its water level drops by more than a metre a year, because the rivers feeding it are used for farming.",
+        "funFact": "Its shore is the lowest land on Earth.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dead_Sea",
+          "Contributions to the knowledge of the fluctuations of the Dead Sea level"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-11",
+    "caseNumber": 7,
+    "statements": [
+      {
+        "id": "atlas-007-1",
+        "text": "Australia is wider than the Moon.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Australia is about 4,000 km from west to east. The Moon is about 3,475 km across.",
+        "funFact": "Australia is the only country that covers a whole continent.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Geography_of_Australia",
+          "https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/continental-extremities",
+          "https://science.nasa.gov/moon/facts/"
+        ]
+      },
+      {
+        "id": "atlas-007-2",
+        "text": "Finland has more saunas than people.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Finland has between 2 and 3.2 million saunas for about 5.6 million people.",
+        "funFact": "That is still roughly one sauna for every two people.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sauna",
+          "https://www.thetimes.com/travel/destinations/europe-travel/finland/im-a-war-correspondent-in-the-happiest-country-on-earth-fth8blln5"
+        ]
+      },
+      {
+        "id": "atlas-007-3",
+        "text": "K2 was first climbed in winter by a Polish team.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "A team of Nepali climbers made the first winter ascent in January 2021.",
+        "funFact": "K2 is the second-highest mountain on Earth.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/K2",
+          "https://www.msn.com/en-us/news/world/nepali-mountaineers-achieve-historic-winter-first-on-k2/ar-BB1cOfjx"
+        ]
+      },
+      {
+        "id": "atlas-007-4",
+        "text": "Nepal’s clocks run 15 minutes ahead of India’s.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Nepal uses UTC+5:45, India UTC+5:30.",
+        "funFact": "Only a few places on Earth use a 45-minute offset.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nepal_Standard_Time",
+          "http://www.nepalitimes.com.np/issue/155/Heritage/10013"
+        ]
+      },
+      {
+        "id": "atlas-007-5",
+        "text": "A town in Alaska had a cat as its honorary mayor for 20 years.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Stubbs was honorary mayor of Talkeetna from 1997 until his death in 2017.",
+        "funFact": "Tourists came from all over the world to meet him.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stubbs_(cat)",
+          "http://www.upi.com/Odd_News/2012/07/15/Alaska-town-elects-a-cat-for-mayor/UPI-92141342368115/"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-12",
+    "caseNumber": 8,
+    "statements": [
+      {
+        "id": "atlas-008-1",
+        "text": "The longest border between two countries runs between Russia and China.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "The longest runs between Canada and the USA. Kazakhstan–Russia comes second.",
+        "funFact": "The Canada–US border is almost 9,000 km long.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kazakhstan%E2%80%93Russia_border",
+          "https://www.statista.com/statistics/1103985/border-length-between-countries/#:~:text=The%20international%20land%20border%20between,between%20Alaska%20and%20northern%20Canada"
+        ]
+      },
+      {
+        "id": "atlas-008-2",
+        "text": "There are no roads between the towns of Greenland.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Towns are linked only by plane, helicopter, boat or dog sled.",
+        "funFact": "Greenland is the largest island on Earth.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Greenland",
+          "https://www.iexplore.com/articles/travel-guides/north-america/greenland/transportation"
+        ]
+      },
+      {
+        "id": "atlas-008-3",
+        "text": "Before humans arrived, the only land mammals in New Zealand were bats.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "There were no other native land mammals, so birds filled many of their roles.",
+        "funFact": "Many of those birds, like the kiwi, cannot fly.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fauna_of_New_Zealand",
+          "https://www.doc.govt.nz/nature/native-animals/bats-pekapeka/"
+        ]
+      },
+      {
+        "id": "atlas-008-4",
+        "text": "Parts of Mexico City sink by up to 50 cm a year.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The city stands on an old lake bed, and pumping groundwater makes the ground sink.",
+        "funFact": "The Aztecs founded it as Tenochtitlan on an island in that lake.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mexico_City",
+          "https://eos.org/research-spotlights/the-looming-crisis-of-sinking-ground-in-mexico-city"
+        ]
+      },
+      {
+        "id": "atlas-008-5",
+        "text": "China has a copy of Paris whose Eiffel Tower is taller than the original.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The replica in Tianducheng is 108 m tall, about a third of the original.",
+        "funFact": "For years few people lived there.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tianducheng",
+          "Constructing Utopias: China's New Town Movement in the 21st Century"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-13",
+    "caseNumber": 9,
+    "statements": [
+      {
+        "id": "atlas-009-1",
+        "text": "In 1917, the USA bought a group of Caribbean islands from Denmark.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The Danish West Indies became the US Virgin Islands.",
+        "funFact": "The price was 25 million dollars in gold.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/United_States_Virgin_Islands",
+          "https://www.cia.gov/the-world-factbook/countries/virgin-islands/"
+        ]
+      },
+      {
+        "id": "atlas-009-2",
+        "text": "Alaska is both the westernmost and the easternmost US state.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Its Aleutian Islands cross the 180th meridian into the Eastern Hemisphere.",
+        "funFact": "It is also the northernmost state.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Alaska",
+          "https://www.britannica.com/place/Alaska"
+        ]
+      },
+      {
+        "id": "atlas-009-3",
+        "text": "Australia moved its official map coordinates by 1.8 metres because the continent drifts.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Australia moves about 7 cm north each year, so its coordinate system was updated.",
+        "funFact": "Without the update, GPS positions would have been increasingly off.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Geocentric_Datum_of_Australia_1994",
+          "http://www.ga.gov.au/scientific-topics/positioning-navigation/geodesy/datums-projections/gda2020"
+        ]
+      },
+      {
+        "id": "atlas-009-4",
+        "text": "In the Norwegian city of Tromsø, the sun does not rise for six months every winter.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "The polar night in Tromsø lasts about two months.",
+        "funFact": "In summer the sun does not set for about two months.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Troms%C3%B8",
+          "http://sharki.oslo.dnmi.no/portal/page?_pageid=73,39035,73_39049&_dad=portal&_schema=PORTAL"
+        ]
+      },
+      {
+        "id": "atlas-009-5",
+        "text": "The most remote island on Earth belongs to Norway.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Bouvet Island, in the South Atlantic, lies about 1,700 km from Antarctica, its nearest land.",
+        "funFact": "It has its own internet domain, “.bv”, which has never been used.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bouvet_Island",
+          "https://stadnamn.npolar.no/Bouvetøya/Bouvetøya"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-14",
+    "caseNumber": 10,
+    "statements": [
+      {
+        "id": "atlas-010-1",
+        "text": "Ethiopia’s calendar has 13 months.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Twelve months have 30 days, and a 13th month has 5 or 6 days.",
+        "funFact": "It runs about seven to eight years behind the Western calendar.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ethiopian_calendar",
+          "https://www.bbc.com/news/world-africa-57443424"
+        ]
+      },
+      {
+        "id": "atlas-010-2",
+        "text": "The Danube flows through five capital cities.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It flows through four: Vienna, Bratislava, Budapest and Belgrade.",
+        "funFact": "It passes through or along the borders of 10 countries.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Danube"
+        ]
+      },
+      {
+        "id": "atlas-010-3",
+        "text": "The Amazon once flowed west, into the Pacific.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Before the Andes rose, the river ran in the opposite direction.",
+        "funFact": "Today it empties into the Atlantic.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Amazon_River",
+          "http://news.bbc.co.uk/2/hi/science/nature/6080232.stm"
+        ]
+      },
+      {
+        "id": "atlas-010-4",
+        "text": "Lake Hillier in Australia is pink because of a pink mineral in its bed.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The colour comes from salt-loving algae and bacteria.",
+        "funFact": "The water is safe to swim in.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lake_Hillier",
+          "http://www.dpaw.wa.gov.au/images/documents/conservation-management/wetlands/Wetland_management_guide/Chapter_2_Understanding_wetlands_full.pdf"
+        ]
+      },
+      {
+        "id": "atlas-010-5",
+        "text": "The deepest lake in the world is in Canada.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Lake Baikal in Russia is the deepest, at about 1,640 m.",
+        "funFact": "It holds more fresh water than all of North America’s Great Lakes together.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lake_Baikal",
+          "https://timesofindia.indiatimes.com/world/deepest-lakes-in-the-world-2024/articleshow/111843110.cms"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-15",
+    "caseNumber": 11,
+    "statements": [
+      {
+        "id": "atlas-011-1",
+        "text": "Thimphu, the capital of Bhutan, has a single traffic light.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "It has none. Lights were once installed, but removed before they were ever switched on. Police direct traffic by hand.",
+        "funFact": "The only other capital without traffic lights is Ngerulmud, in Palau.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thimphu",
+          "http://www.thimphu.gov.bt/profile.php"
+        ]
+      },
+      {
+        "id": "atlas-011-2",
+        "text": "Liechtenstein is one of only two countries where you must cross two borders to reach the sea.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Liechtenstein and Uzbekistan are surrounded only by other landlocked countries.",
+        "funFact": "Liechtenstein has no army and no airport.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Landlocked_country",
+          "https://unctadstat.unctad.org/CountryProfile/GeneralProfile/en-GB/398/index.html"
+        ]
+      },
+      {
+        "id": "atlas-011-3",
+        "text": "Denmark and Canada fought a “war” over a tiny island by leaving bottles of alcohol on it.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "In the Whisky War over Hans Island, each side left a bottle for the other, until the island was split in 2022.",
+        "funFact": "The island is just 1.3 km² of bare rock.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Whisky_War",
+          "https://insh.world/geo/canada-keeps-leaving-bottles-whiskey-remote-island/"
+        ]
+      },
+      {
+        "id": "atlas-011-4",
+        "text": "In Venezuela, lightning flashes over the same lake on more than 100 nights a year.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Catatumbo lightning forms where the Catatumbo River meets Lake Maracaibo.",
+        "funFact": "Sailors once used it to find their way.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Catatumbo_lightning",
+          "https://www.theguardian.com/world/2010/mar/05/venezuela-lightning-el-nino"
+        ]
+      },
+      {
+        "id": "atlas-011-5",
+        "text": "In the Philippines there is an island in a lake on an island in a lake on an island.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Vulcan Point sits in a crater lake on Volcano Island, in Taal Lake, on the island of Luzon.",
+        "funFact": "Taal is one of the most active volcanoes in the Philippines.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vulcan_Point",
+          "http://www.elbruz.org/Special%20Projects/Islands%20and%20Lakes.htm"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-16",
+    "caseNumber": 12,
+    "statements": [
+      {
+        "id": "atlas-012-1",
+        "text": "The southernmost city in the world is in Australia.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The southernmost cities lie in South America, such as Ushuaia in Argentina.",
+        "funFact": "Ushuaia calls itself “the end of the world”.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ushuaia",
+          "https://worldpopulationreview.com/cities/argentina/ushuaia"
+        ]
+      },
+      {
+        "id": "atlas-012-2",
+        "text": "Mexico once had an emperor from Spain.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "Maximilian I came from Austria, a brother of the Austrian emperor. He ruled from 1864 to 1867.",
+        "funFact": "He was executed by Mexican republicans.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Maximilian_I_of_Mexico",
+          "Maximilian and Carlota: Europe's Last Empire in Mexico."
+        ]
+      },
+      {
+        "id": "atlas-012-3",
+        "text": "The Pacific end of the Panama Canal lies further east than its Atlantic end.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Panama curves, so the canal runs from north-west to south-east.",
+        "funFact": "Ships take about 8 to 10 hours to pass through.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Panama_Canal",
+          "https://www.openstreetmap.org/node/339209702",
+          "https://www.openstreetmap.org/node/2606132097"
+        ]
+      },
+      {
+        "id": "atlas-012-4",
+        "text": "Afghanistan’s clocks run 15 minutes ahead of Iran’s.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "They run a full hour ahead: Afghanistan uses UTC+4:30, Iran UTC+3:30.",
+        "funFact": "Both countries use half-hour time offsets.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Time_in_Afghanistan",
+          "https://www.cia.gov/the-world-factbook/field/capital"
+        ]
+      },
+      {
+        "id": "atlas-012-5",
+        "text": "The shortest border between two countries is less than 100 metres long.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "About 85 m separate Spain’s Peñón de Vélez de la Gomera from Morocco.",
+        "funFact": "The rock was an island until a storm joined it to the mainland in 1934.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_de_V%C3%A9lez_de_la_Gomera",
+          "The Global Society and Its Enemies"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-17",
+    "caseNumber": 13,
+    "statements": [
+      {
+        "id": "atlas-013-1",
+        "text": "In a US town, a fire has been burning underground since 1962.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "A coal seam caught fire under Centralia, Pennsylvania, and almost everyone moved away.",
+        "funFact": "Smoke still rises from cracks in the ground.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania",
+          "http://www.smithsonianmag.com/issues/2005/may/firehole.php"
+        ]
+      },
+      {
+        "id": "atlas-013-2",
+        "text": "The US city of Detroit lies north of the Canadian city of Windsor.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Windsor sits on the south bank of the Detroit River, across from Detroit.",
+        "funFact": "The two cities are linked by a bridge and a tunnel.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Windsor,_Ontario",
+          "https://www.openstreetmap.org/relation/7025718",
+          "https://www.openstreetmap.org/relation/134591"
+        ]
+      },
+      {
+        "id": "atlas-013-3",
+        "text": "France borders more countries than any other country.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "China and Russia border 14 countries each.",
+        "funFact": "Counting its overseas territories, France has 11 neighbours.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Borders_of_China"
+        ]
+      },
+      {
+        "id": "atlas-013-4",
+        "text": "An island in Japan is overrun by tame wild rabbits.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Hundreds of rabbits roam Ōkunoshima freely.",
+        "funFact": "During World War II, the island hid a poison gas factory.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/%C5%8Ckunoshima",
+          "https://www.theguardian.com/world/2026/jan/02/japan-island-rabbit-okunoshima"
+        ]
+      },
+      {
+        "id": "atlas-013-5",
+        "text": "A Spanish village had every house painted pink for a Pink Panther film.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Júzcar was painted blue in 2011 for a Smurfs film, and the villagers kept the colour.",
+        "funFact": "Before that, it was a white village.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/J%C3%BAzcar",
+          "https://www.independent.co.uk/news/world/europe/spanish-village-happy-to-be-left-feeling-blue-by-smurfs-6279106.html"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-18",
+    "caseNumber": 14,
+    "statements": [
+      {
+        "id": "atlas-014-1",
+        "text": "A US town called Boring is twinned with a Scottish village called Dull.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Boring, Oregon, and Dull, in Perthshire, became partners in 2012.",
+        "funFact": "Later they were joined by Bland, in Australia.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Boring,_Oregon",
+          "https://books.google.com/books?id=6d55DwAAQBAJ"
+        ]
+      },
+      {
+        "id": "atlas-014-2",
+        "text": "A French town lies completely surrounded by Spain.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It is the other way round: Llívia is a Spanish town surrounded by France.",
+        "funFact": "Llívia has one of the oldest pharmacies in Europe.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ll%C3%ADvia",
+          "https://www.doi.org/10.1111/j.1467-8306.1959.tb01614.x"
+        ]
+      },
+      {
+        "id": "atlas-014-3",
+        "text": "Napoleon sold the USA an area almost four times the size of France.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The Louisiana Purchase of 1803 covered about 2.1 million km².",
+        "funFact": "It doubled the size of the United States.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Louisiana_Purchase",
+          "https://www.slate.com/articles/news_and_politics/history/2017/03/how_much_did_the_louisiana_purchase_actually_cost.html"
+        ]
+      },
+      {
+        "id": "atlas-014-4",
+        "text": "Children go to school in Antarctica.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Chile’s Villa Las Estrellas has a school for the families living there.",
+        "funFact": "It is one of only two civilian settlements in Antarctica.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Villa_Las_Estrellas",
+          "https://laprensaaustral.cl/2022/04/12/la-colonizacion-de-la-antartica-con-familias-chilenas-y-la-instalacion-de-la-escuela-villa-las-estrellas/"
+        ]
+      },
+      {
+        "id": "atlas-014-5",
+        "text": "Rome lies further north than New York City.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Rome lies at about 41.9°N, New York at about 40.7°N.",
+        "funFact": "Its mild climate comes from the Mediterranean Sea.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rome",
+          "https://www.openstreetmap.org/relation/41485",
+          "https://www.openstreetmap.org/relation/175905"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-19",
+    "caseNumber": 15,
+    "statements": [
+      {
+        "id": "atlas-015-1",
+        "text": "Tokyo lies further south than Cairo.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Cairo lies at about 30°N, Tokyo at about 35.7°N.",
+        "funFact": "Tokyo lies at about the same latitude as Tehran.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cairo",
+          "https://en.wikipedia.org/wiki/Tokyo"
+        ]
+      },
+      {
+        "id": "atlas-015-2",
+        "text": "An underground city in Turkey had room for about 20,000 people.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Derinkuyu was carved into soft rock and reaches about 85 m deep.",
+        "funFact": "It was rediscovered in 1963 when a man knocked down a wall in his house.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+          "https://www.bbc.com/travel/article/20220810-derinkuyu-turkeys-underground-city-of-20000-people"
+        ]
+      },
+      {
+        "id": "atlas-015-3",
+        "text": "In 2009, the government of the Maldives held a cabinet meeting underwater.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Ministers in diving gear met on the seabed to warn about rising sea levels.",
+        "funFact": "Most of the Maldives lies less than 1.5 m above the sea.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mohamed_Nasheed",
+          "http://www.thehindu.com/news/international/article34170.ece"
+        ]
+      },
+      {
+        "id": "atlas-015-4",
+        "text": "The point on Earth’s surface farthest from its centre is in Ecuador.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It is the summit of Chimborazo, because the Earth bulges at the equator.",
+        "funFact": "It is about 2 km farther from the centre than the top of Everest.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chimborazo",
+          "https://oceanservice.noaa.gov/facts/highestpoint.html"
+        ]
+      },
+      {
+        "id": "atlas-015-5",
+        "text": "London Bridge was sold and rebuilt in Texas.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was rebuilt in Arizona, in Lake Havasu City, after an American bought it in 1968.",
+        "funFact": "It is now one of Arizona’s biggest tourist sights.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/London_Bridge_(Lake_Havasu_City)",
+          "https://www.golakehavasu.com/london-bridge"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-20",
+    "caseNumber": 16,
+    "statements": [
+      {
+        "id": "atlas-016-1",
+        "text": "Two islands less than 4 km apart lie almost a whole day apart in time.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Big Diomede (Russia) and Little Diomede (USA) lie on either side of the date line.",
+        "funFact": "In winter, the sea between them sometimes freezes over.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Diomede_Islands",
+          "https://epaper.dawn.com/DetailImage.php?StoryImage=18_11_2017_375_002"
+        ]
+      },
+      {
+        "id": "atlas-016-2",
+        "text": "An old sea fort off the coast of England is recognised by the UN as a country.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Sealand claims to be a country, but no state and no international body recognises it.",
+        "funFact": "It sits on a World War II anti-aircraft platform.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Principality_of_Sealand",
+          "https://www.bbc.com/news/uk-england-suffolk-41135081"
+        ]
+      },
+      {
+        "id": "atlas-016-3",
+        "text": "In 1970, an Australian farmer declared his wheat farm an independent country.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Leonard Casley founded the “Principality of Hutt River” after a dispute over wheat quotas. It lasted 50 years.",
+        "funFact": "It printed its own stamps and coins.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Principality_of_Hutt_River",
+          "https://www.abc.net.au/news/2017-02-02/prince-leonard-of-hutt-river-principality-abdicates-to-son/8232730?pfmredir=sm"
+        ]
+      },
+      {
+        "id": "atlas-016-4",
+        "text": "Saudi Arabia has no permanent rivers.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Its riverbeds, called wadis, only carry water after rare rains.",
+        "funFact": "Much of its drinking water comes from desalinated sea water.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Saudi_Arabia",
+          "http://www.britannica.com/EBchecked/topic/525348/Saudi-Arabia"
+        ]
+      },
+      {
+        "id": "atlas-016-5",
+        "text": "The coldest inhabited place on Earth is a village in Canada.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It is Oymyakon in Siberia, where about −68 °C has been recorded.",
+        "funFact": "It lies in Yakutia, in north-eastern Russia.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Oymyakon",
+          "https://www.cntraveler.com/story/this-is-the-coldest-permanently-inhabited-place-on-earth"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-21",
+    "caseNumber": 17,
+    "statements": [
+      {
+        "id": "atlas-017-1",
+        "text": "A town in Nebraska has a single resident, who is also its mayor.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Elsie Eiler is Monowi’s only inhabitant. She also runs the tavern and the library.",
+        "funFact": "She grants herself a liquor licence every year.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Monowi,_Nebraska",
+          "https://api.census.gov/data/2020/dec/pl?get=NAME%2CP1_001N&for=place%3A32550&in=state%3A31"
+        ]
+      },
+      {
+        "id": "atlas-017-2",
+        "text": "A giant ring in the Sahara, visible from space, is the crater of a meteorite.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "The Richat Structure is a worn-down dome of rock, not an impact crater.",
+        "funFact": "It is about 40 km across.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Richat_Structure",
+          "https://iugs-geoheritage.org/videos-pdfs/iugs_first_100_book_v2.pdf"
+        ]
+      },
+      {
+        "id": "atlas-017-3",
+        "text": "A German town was built inside the crater of an old volcano.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Nördlingen lies in a crater left by a meteorite about 15 million years ago.",
+        "funFact": "Its church tower is built from stone shaped by the impact.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/N%C3%B6rdlingen",
+          "https://www.bbc.com/reel/video/p08539g6/the-ancient-town-with-a-history-from-outer-space"
+        ]
+      },
+      {
+        "id": "atlas-017-4",
+        "text": "In Lesotho, even the lowest point lies more than 1,000 metres above sea level.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Its lowest point is about 1,400 m high, the highest low point of any country.",
+        "funFact": "Lesotho is completely surrounded by South Africa.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/List_of_countries_by_lowest_point",
+          "https://www.cia.gov/the-world-factbook/countries/lesotho/"
+        ]
+      },
+      {
+        "id": "atlas-017-5",
+        "text": "There is a sunken continent under New Zealand.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Zealandia is a mostly submerged continent: about 94% of it lies under the sea.",
+        "funFact": "New Zealand and New Caledonia are its highest parts.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Zealandia",
+          "https://www.gns.cri.nz/research/marine/images/unclosbook_print.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-22",
+    "caseNumber": 18,
+    "statements": [
+      {
+        "id": "atlas-018-1",
+        "text": "On a Scottish island, planes land on a beach that disappears at high tide.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Barra Airport has the only scheduled flights in the world that land on a beach.",
+        "funFact": "Flight times depend on the tides.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barra_Airport",
+          "http://www.hial.co.uk/barra-airport.html"
+        ]
+      },
+      {
+        "id": "atlas-018-2",
+        "text": "In Gibraltar, the main road crosses the airport runway.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Cars and pedestrians wait at barriers whenever a plane lands or takes off.",
+        "funFact": "Gibraltar covers less than 7 km².",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gibraltar_International_Airport",
+          "https://www.gibraltar.gov.gi/press-releases/airport-tunnel-to-open-on-31st-march-2023-1772023-8730"
+        ]
+      },
+      {
+        "id": "atlas-018-3",
+        "text": "In Kenya, elephants walk deep into a cave at night to dig for salt.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "In Kitum Cave on Mount Elgon, elephants scrape salt from the walls with their tusks.",
+        "funFact": "The cave may have been dug partly by the elephants themselves.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kitum_Cave",
+          "http://faculty.jsd.claremont.edu/dmcfarlane/MtElgon/index.htm"
+        ]
+      },
+      {
+        "id": "atlas-018-4",
+        "text": "Brazil’s capital, Brasília, was built in the shape of a star.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Seen from above, it is shaped like an aeroplane or a bird.",
+        "funFact": "It was built from scratch in just a few years.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bras%C3%ADlia",
+          "https://g1.globo.com/df/distrito-federal/noticia/2019/06/04/aviao-ou-borboleta-entenda-as-inspiracoes-de-lucio-costa-para-o-projeto-de-brasilia.ghtml"
+        ]
+      },
+      {
+        "id": "atlas-018-5",
+        "text": "In 1986, a lake in Cameroon released a gas cloud that killed about 1,700 people.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Lake Nyos released a huge cloud of carbon dioxide that suffocated people and animals for kilometres around.",
+        "funFact": "Pipes now let the gas escape slowly.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lake_Nyos",
+          "https://time.com/archive/6707054/cameroon-the-lake-of-death/"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-23",
+    "caseNumber": 19,
+    "statements": [
+      {
+        "id": "atlas-019-1",
+        "text": "Most people on the Pitcairn Islands are descended from shipwrecked whalers.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "They descend from the mutineers of HMS Bounty, who settled there with Tahitians in 1790.",
+        "funFact": "Only about 50 people live there.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pitcairn_Islands",
+          "https://www.immigration.pn/life-on-pitcairn-island"
+        ]
+      },
+      {
+        "id": "atlas-019-2",
+        "text": "On a Japanese island, fewer than 200 people live in and around the crater of a volcano.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Aogashima’s village sits on a volcanic caldera that last erupted in the 1780s.",
+        "funFact": "It can only be reached by helicopter or boat.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Aogashima,_Tokyo",
+          "https://www.nikkei.com/article/DGXZQOCD174H90X10C23A3000000/"
+        ]
+      },
+      {
+        "id": "atlas-019-3",
+        "text": "Andorra is ruled jointly by the King of Spain and the President of France.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Its two heads of state are the Bishop of Urgell, in Spain, and the President of France.",
+        "funFact": "Andorra has no airport.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Andorra",
+          "https://www.consellgeneral.ad/fitxers/documents/constitucio/const-en"
+        ]
+      },
+      {
+        "id": "atlas-019-4",
+        "text": "Denmark has the youngest national flag in Europe.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Denmark’s flag is the oldest national flag still in use.",
+        "funFact": "It is called the Dannebrog.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flag_of_Denmark",
+          "https://www.guinnessworldrecords.com/world-records/oldest-continuously-used-national-flag/"
+        ]
+      },
+      {
+        "id": "atlas-019-5",
+        "text": "Satellites are tested on a salt flat in Bolivia.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Salar de Uyuni is so flat that it is used to calibrate satellites.",
+        "funFact": "It is the largest salt flat in the world.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+          "The salt flat with curious curves"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-24",
+    "caseNumber": 20,
+    "statements": [
+      {
+        "id": "atlas-020-1",
+        "text": "A Dutch village has no roads in its old centre, only canals and footpaths.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "In Giethoorn, people get around by boat, bike or on foot.",
+        "funFact": "It is often called the Venice of the Netherlands.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Giethoorn",
+          "https://www.winnipegfreepress.com/travel/venice-of-the-netherlands-a-scenic-delight-563433442.html"
+        ]
+      },
+      {
+        "id": "atlas-020-2",
+        "text": "A city in Yemen has had mud-brick high-rises since the 16th century.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Shibam, called “the Manhattan of the desert”, has mud-brick tower houses of up to 11 storeys.",
+        "funFact": "Its buildings must be repaired with fresh mud regularly.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shibam",
+          "https://www.albayan.ae/editors-choice/asfar/2012-07-30-1.1698590"
+        ]
+      },
+      {
+        "id": "atlas-020-3",
+        "text": "San Marino claims to have been founded in the year 301.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It calls itself the oldest republic in the world.",
+        "funFact": "It is completely surrounded by Italy.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/San_Marino",
+          "https://www.dw.com/en/europes-micro-states-04-san-marino/video-17804426"
+        ]
+      },
+      {
+        "id": "atlas-020-4",
+        "text": "Iceland has the largest army per person in Europe.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Iceland has no standing army at all.",
+        "funFact": "It is a founding member of NATO.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Iceland",
+          "Book: Rae, Earthquakes and Volcanoes (2008), p. 9"
+        ]
+      },
+      {
+        "id": "atlas-020-5",
+        "text": "Nepal’s flag is a perfect square.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It is made of two stacked triangles: the only national flag that is not a rectangle.",
+        "funFact": "The triangles stand for the Himalayas.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+          "https://www.crwflags.com/fotw/flags/np.html"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-25",
+    "caseNumber": 21,
+    "statements": [
+      {
+        "id": "atlas-021-1",
+        "text": "An island in Yemen has trees that bleed a red sap called dragon’s blood.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The dragon blood tree grows only on Socotra.",
+        "funFact": "Its umbrella shape helps it catch moisture from the air.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Socotra",
+          "https://web.archive.org/web/20060806223654/http://www.aiys.org/webdate/socot.html"
+        ]
+      },
+      {
+        "id": "atlas-021-2",
+        "text": "Myanmar built a new capital with 20-lane highways that are almost empty.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Naypyidaw became the capital in 2005. Its huge roads see very little traffic.",
+        "funFact": "It is several times larger in area than London.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Naypyidaw",
+          "https://www.reuters.com/article/idUSTRE60G08C20100117"
+        ]
+      },
+      {
+        "id": "atlas-021-3",
+        "text": "One country has an assault rifle on its flag.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Mozambique’s flag shows an AK-47 with a bayonet, crossed with a hoe.",
+        "funFact": "The book behind them stands for education.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+          "Book: Encyclopædia Britannica 2024: \"The symbolic value of the AK-47 to such movements is demonstrated by its presence"
+        ]
+      },
+      {
+        "id": "atlas-021-4",
+        "text": "The world’s largest seed grows on a palm tree in Hawaii.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "The coco de mer grows naturally only in the Seychelles.",
+        "funFact": "A single seed can weigh more than 15 kg.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lodoicea",
+          "Lodoicea maldivica"
+        ]
+      },
+      {
+        "id": "atlas-021-5",
+        "text": "A flat-topped mountain in South America inspired Tolkien’s The Lord of the Rings.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Mount Roraima is thought to have inspired Arthur Conan Doyle’s The Lost World.",
+        "funFact": "Three countries meet on its summit.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Lost_World_(Conan_Doyle_novel)",
+          "http://www.depauw.edu/sfs/reviews_pages/r70.htm#A70"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-26",
+    "caseNumber": 22,
+    "statements": [
+      {
+        "id": "atlas-022-1",
+        "text": "An Italian hill town can only be reached on foot, over a long bridge.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Civita di Bagnoregio sits on a crumbling hilltop and is known as “the dying town”.",
+        "funFact": "Only about a dozen people live there.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Civita_di_Bagnoregio",
+          "https://www.theguardian.com/world/2017/aug/19/civita-di-bagnoregio-italy-dying-town-tourist-toll"
+        ]
+      },
+      {
+        "id": "atlas-022-2",
+        "text": "Surtsey, an island that rose out of the sea off Iceland in 1963, is open to tourists.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "Only a few scientists may go there, to study how life arrives on new land.",
+        "funFact": "It formed in a volcanic eruption that lasted almost four years.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Surtsey",
+          "https://whc.unesco.org/en/news/453/"
+        ]
+      },
+      {
+        "id": "atlas-022-3",
+        "text": "Nauru’s capital is the smallest capital city in the world.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Nauru has no official capital at all.",
+        "funFact": "It is one of the smallest countries on Earth.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nauru",
+          "Worldwide Government Directory with Intergovernmental Organizations"
+        ]
+      },
+      {
+        "id": "atlas-022-4",
+        "text": "A lake in Russia is so radioactive that standing on its shore for an hour could kill you.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Lake Karachay was used as a dump for nuclear waste.",
+        "funFact": "It has since been filled in with concrete and rocks.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lake_Karachay",
+          "http://www.nti.org/learn/facilities/894/"
+        ]
+      },
+      {
+        "id": "atlas-022-5",
+        "text": "On a Japanese island, cats outnumber people by more than ten to one.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Aoshima has a handful of residents and well over a hundred cats.",
+        "funFact": "The cats were brought to deal with mice on fishing boats.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Aoshima,_Ehime",
+          "https://www.reuters.com/article/us-japan-cats-idUSKBN0LZ0FU20150303"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-27",
+    "caseNumber": 23,
+    "statements": [
+      {
+        "id": "atlas-023-1",
+        "text": "A waterfall in Antarctica is blood-red because of algae.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The colour comes from iron in salty water that rusts when it meets the air.",
+        "funFact": "It is called Blood Falls.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Blood_Falls",
+          "https://www.sciencedaily.com/releases/2003/11/031105064856.htm"
+        ]
+      },
+      {
+        "id": "atlas-023-2",
+        "text": "In an Indian village, houses traditionally have no doors.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "In Shani Shingnapur, people believe the god Shani protects them from theft.",
+        "funFact": "Even its bank branch opened without locked doors.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shani_Shingnapur",
+          "http://www.maharashtra.gov.in/english/gazetteer/Ahmadnagar/places_Sonai.html"
+        ]
+      },
+      {
+        "id": "atlas-023-3",
+        "text": "The Atlantic Ocean gets a few centimetres wider every year.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "The Americas drift away from Europe and Africa along the Mid-Atlantic Ridge.",
+        "funFact": "Iceland sits right on top of the ridge.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mid-Atlantic_Ridge",
+          "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+        ]
+      },
+      {
+        "id": "atlas-023-4",
+        "text": "In Palau, swimmers stay out of a lake full of jellyfish with a deadly sting.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Jellyfish Lake is a popular place to snorkel among millions of jellyfish.",
+        "funFact": "The jellyfish follow the sun across the lake every day.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jellyfish_Lake",
+          "http://www.kororstategov.com/pdf/9th%20laws/K9-248-2011%20Rock%20Island%20Permit%20Fee%20Increase.pdf"
+        ]
+      },
+      {
+        "id": "atlas-023-5",
+        "text": "Uluru is the largest rock in Australia.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Mount Augustus in Western Australia is about twice as large as Uluru.",
+        "funFact": "It is far less visited because it is so remote.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mount_Augustus,_Western_Australia",
+          "http://www.australia.gov.au/about-australia/australian-story/austn-rocks-and-mountains"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-28",
+    "caseNumber": 24,
+    "statements": [
+      {
+        "id": "atlas-024-1",
+        "text": "In Sweden, a hotel made of ice is rebuilt every winter.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The Icehotel in Jukkasjärvi melts each spring and is built again from river ice.",
+        "funFact": "Even the beds are made of ice, covered with reindeer skins.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Icehotel",
+          "https://books.google.com/books?id=PrRdc5SI_R4C&pg=PT105"
+        ]
+      },
+      {
+        "id": "atlas-024-2",
+        "text": "In Kazakhstan, the trunks of a drowned forest stick out of a lake.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Lake Kaindy formed when a landslide blocked a gorge and flooded the spruce trees.",
+        "funFact": "The cold water keeps the trees from rotting.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lake_Kaindy",
+          "https://www.amusingplanet.com/2012/07/sunken-forest-of-lake-kaindy.html"
+        ]
+      },
+      {
+        "id": "atlas-024-3",
+        "text": "A Japanese village replaced its missing residents with robots.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It is dolls: an artist in Nagoro made hundreds of life-sized dolls of people who left or died.",
+        "funFact": "The village school, closed for years, is full of doll pupils.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nagoro",
+          "https://hochi.news/articles/20260114-OHT1T51059.html?page=1"
+        ]
+      },
+      {
+        "id": "atlas-024-4",
+        "text": "The largest lake in the world is called a sea.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "The Caspian Sea is the largest lake on Earth.",
+        "funFact": "Its water is about a third as salty as sea water.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Caspian_Sea",
+          "http://en.kremlin.ru/supplement/5328"
+        ]
+      },
+      {
+        "id": "atlas-024-5",
+        "text": "The highest mountain of the Netherlands is in Europe.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It is Mount Scenery, on the Caribbean island of Saba.",
+        "funFact": "It is a dormant volcano.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mount_Scenery",
+          "https://www.openstreetmap.org/node/12957936110",
+          "https://www.openstreetmap.org/node/98262351"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-29",
+    "caseNumber": 25,
+    "statements": [
+      {
+        "id": "atlas-025-1",
+        "text": "A whole Dutch province was at the bottom of the sea less than 100 years ago.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Flevoland was reclaimed from the sea in the 1950s and 1960s.",
+        "funFact": "It is one of the largest artificial islands in the world.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flevoland",
+          "https://archive.org/details/howitworks09mars"
+        ]
+      },
+      {
+        "id": "atlas-025-2",
+        "text": "Iceland’s parliament was founded in the year 1300.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The Althing was founded in 930, one of the oldest parliaments in the world.",
+        "funFact": "It first met in the open air, at Þingvellir.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Althing",
+          "http://europa.eu/youth/is/article/61/4215_en"
+        ]
+      },
+      {
+        "id": "atlas-025-3",
+        "text": "Paraguay’s flag shows a different picture on each side.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The front shows the national coat of arms, the back the treasury seal.",
+        "funFact": "It is one of very few flags with two different sides.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flag_of_Paraguay",
+          "https://www.britannica.com/topic/flag-of-Oregon"
+        ]
+      },
+      {
+        "id": "atlas-025-4",
+        "text": "In a Spanish town, many houses are built under huge rock overhangs.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "In Setenil de las Bodegas, homes are tucked into the cliffs of a river gorge.",
+        "funFact": "Its name refers to the wine cellars once kept there.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Setenil_de_las_Bodegas",
+          "https://datacommons.org/place/wikidataId/Q918623"
+        ]
+      },
+      {
+        "id": "atlas-025-5",
+        "text": "Australia’s capital, Canberra, was designed by an American architect couple.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Walter Burley Griffin and Marion Mahony Griffin won the design competition in 1912.",
+        "funFact": "Canberra was a compromise between Sydney and Melbourne.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Canberra",
+          "https://darwin-online.org.uk/converted/pdf/1835_Lhotsky_AustralianAlps_CUL-DAR.LIB.765.pdf"
+        ]
+      }
+    ]
+  }
+]

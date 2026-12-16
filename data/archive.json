@@ -1,0 +1,1674 @@
+[
+  {
+    "mode": "archive",
+    "date": "2026-12-05",
+    "caseNumber": 1,
+    "statements": [
+      {
+        "id": "archive-001-1",
+        "text": "In 1814, a flood of beer swept through a London street and killed eight people.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "A huge vat burst at a brewery, and over a million litres of beer poured out.",
+        "funFact": "The brewery was not blamed: the court called it an act of God.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/London_Beer_Flood",
+          "Book: \"Dreadful Accident at H Meux & Co's Brewhouse\". The Times"
+        ]
+      },
+      {
+        "id": "archive-001-2",
+        "text": "Bubble wrap was originally invented as wallpaper.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Its inventors first tried to sell it as textured wallpaper in 1957.",
+        "funFact": "It later became famous for protecting computers during shipping.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bubble_wrap",
+          "http://www.packagingknowledge.com/bubble_film_bags.asp"
+        ]
+      },
+      {
+        "id": "archive-001-3",
+        "text": "In 1474, a rooster in Switzerland was burned at the stake for laying an egg.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "A court in Basel found it guilty, as a rooster’s egg was believed to be the work of the devil.",
+        "funFact": "In the Middle Ages, pigs, rats and even insects were put on trial.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Animal_trial",
+          "https://scholarsarchive.byu.edu/ccr/vol10/iss10/7/"
+        ]
+      },
+      {
+        "id": "archive-001-4",
+        "text": "Vanilla is the most expensive spice in the world.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Saffron is more expensive. Vanilla comes second.",
+        "funFact": "Saffron is made from the dried threads of a crocus flower.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vanilla"
+        ]
+      },
+      {
+        "id": "archive-001-5",
+        "text": "Pizza Hawaii was invented in Sweden.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "It was invented in Canada, by Greek immigrant Sam Panopoulos in 1962.",
+        "funFact": "He named it after the brand of canned pineapple he used.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hawaiian_pizza",
+          "https://www.cbc.ca/news/hawaiian-pizza-sam-panopoulos-1.4155044"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-06",
+    "caseNumber": 2,
+    "statements": [
+      {
+        "id": "archive-002-1",
+        "text": "A group of flamingos is called a “flamboyance”.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "It is one of the collective names for flamingos.",
+        "funFact": "Flamingo chicks are grey; they turn pink from their food.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flamingo",
+          "https://www.dictionary.com/articles/strange-animal-groups-listicle"
+        ]
+      },
+      {
+        "id": "archive-002-2",
+        "text": "Beethoven wrote a song called “Lick me in the arse”.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was Mozart: “Leck mich im Arsch”, a canon for six voices from 1782.",
+        "funFact": "It was first published under a politer title.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leck_mich_im_Arsch",
+          "Eisen, Cliff, et al.: \"Wolfgang Amadeus Mozart\", Grove Dictionary of Music and Musicians Online,"
+        ]
+      },
+      {
+        "id": "archive-002-3",
+        "text": "In 1958, the US Air Force planned to explode a nuclear bomb on the Moon.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Project A119 was meant as a show of strength after the Soviet Union launched Sputnik.",
+        "funFact": "The flash would have been visible from Earth.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Project_A119",
+          "https://www.theguardian.com/science/2000/may/14/spaceexploration.theobserver"
+        ]
+      },
+      {
+        "id": "archive-002-4",
+        "text": "The first text message ever sent said “Happy New Year”.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It said “Merry Christmas”, sent in December 1992.",
+        "funFact": "It was sent from a computer to a phone.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/SMS",
+          "https://news.bbc.co.uk/2/hi/uk_news/2538083.stm"
+        ]
+      },
+      {
+        "id": "archive-002-5",
+        "text": "In 1932, Australia’s army fought a “war” against emus, and lost.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Soldiers with machine guns failed to stop about 20,000 emus from eating crops.",
+        "funFact": "The army pulled out after about a month.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Emu_War",
+          "https://books.google.com/books?id=zM0tG5ApO0UC&pg=PR26"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-07",
+    "caseNumber": 3,
+    "statements": [
+      {
+        "id": "archive-003-1",
+        "text": "One woman survived both the Titanic and the sinking of its sister ship.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Violet Jessop survived the Titanic in 1912 and the Britannic in 1916.",
+        "funFact": "She was also aboard the third sister ship, the Olympic, when it collided with a warship.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Violet_Jessop",
+          "https://books.google.com/books?id=rkepCwAAQBAJ&q=%22Titanic%20Survivor%22&pg=PP1"
+        ]
+      },
+      {
+        "id": "archive-003-2",
+        "text": "Golf has been played on the Moon.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Astronaut Alan Shepard hit two golf balls on the Moon in 1971.",
+        "funFact": "He attached a club head to a tool handle.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Alan_Shepard",
+          "http://airandspace.si.edu/explore-and-learn/topics/apollo/apollo-program/landing-missions/apollo14.cfm"
+        ]
+      },
+      {
+        "id": "archive-003-3",
+        "text": "The thief who stole the Mona Lisa in 1911 was a wealthy French art collector.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was Vincenzo Peruggia, a Louvre worker who had helped build the painting’s glass case. He wanted it returned to Italy.",
+        "funFact": "The painting was recovered in 1914.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "https://www.theguardian.com/books/2009/may/09/ra-scotti-lost-mona-lisa"
+        ]
+      },
+      {
+        "id": "archive-003-4",
+        "text": "Wombats produce cube-shaped droppings.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Their intestines shape the droppings into cubes.",
+        "funFact": "Wombats use them to mark their territory.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wombat",
+          "https://www.theguardian.com/science/2018/nov/18/scientists-unravel-secret-of-cube-shaped-wombat-faeces"
+        ]
+      },
+      {
+        "id": "archive-003-5",
+        "text": "In 1963, the USA sent a cat into space.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was France: Félicette flew on a French rocket and returned alive.",
+        "funFact": "She is the only cat to have gone to space.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/F%C3%A9licette"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-08",
+    "caseNumber": 4,
+    "statements": [
+      {
+        "id": "archive-004-1",
+        "text": "One of the oldest recorded jokes is a fart joke from about 1900 BC.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It comes from ancient Sumer, in what is now Iraq.",
+        "funFact": "It was written on a clay tablet.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Joke",
+          "Book: Joseph 2008"
+        ]
+      },
+      {
+        "id": "archive-004-2",
+        "text": "Ferrari started out making tractors.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "That was Lamborghini. Ferrari began as a racing team.",
+        "funFact": "Lamborghini started building cars after a quarrel with Enzo Ferrari.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lamborghini",
+          "https://www.lamborghini.com/en-en/news/lamborghinis-innovators-from-the-past"
+        ]
+      },
+      {
+        "id": "archive-004-3",
+        "text": "Sloths can hold their breath for up to 40 minutes.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "They slow their heart rate down when they dive.",
+        "funFact": "Sloths are surprisingly good swimmers.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sloth",
+          "Form and Function in the Sloth"
+        ]
+      },
+      {
+        "id": "archive-004-4",
+        "text": "Table tennis was banned in the Soviet Union because it was thought to harm the eyes.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "It was banned from 1930 to 1950.",
+        "funFact": "Table tennis became an Olympic sport in 1988.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Table_tennis",
+          "http://ttfr.ru/rus/russian_table_tennis_history/"
+        ]
+      },
+      {
+        "id": "archive-004-5",
+        "text": "The first webcam was set up to watch a fish tank.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "It watched a coffee pot at Cambridge University, so researchers could check from their desks whether there was coffee left.",
+        "funFact": "The pot was later sold on eBay.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+          "http://www.cl.cam.ac.uk/coffee/qsf/"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-09",
+    "caseNumber": 5,
+    "statements": [
+      {
+        "id": "archive-005-1",
+        "text": "Shakespeare left his wife his “second-best bed” in his will.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It is the only thing he left her by name.",
+        "funFact": "Scholars still argue whether it was an insult.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Anne_Hathaway_(wife_of_Shakespeare)",
+          "Marjorie Garber, Profiling Shakespeare, Routledge, 2008, pp. 170–175."
+        ]
+      },
+      {
+        "id": "archive-005-2",
+        "text": "A woman won at the ancient Olympics even though women were not allowed to watch.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Princess Cynisca of Sparta won the chariot race as the owner of the horses.",
+        "funFact": "She won twice, in 396 and 392 BC.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cynisca",
+          "Welwei, Karl-Wilhelm (Bochum), \"Cynisca\", in: Brill's New Pauly, Antiquity volumes edited by: Hubert Cancik and, Helmuth"
+        ]
+      },
+      {
+        "id": "archive-005-3",
+        "text": "The blue whale is the loudest animal on Earth.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "The sperm whale is louder: its clicks can reach about 230 decibels.",
+        "funFact": "The blue whale is still the largest animal that has ever lived.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sperm_whale",
+          "http://www.bbc.com/earth/story/20160331-the-worlds-loudest-animal-might-surprise-you"
+        ]
+      },
+      {
+        "id": "archive-005-4",
+        "text": "Cats cannot taste sweetness.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Cats lack a working receptor for sweet taste.",
+        "funFact": "They are strict meat-eaters.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cat",
+          "Major taste loss in carnivorous mammals"
+        ]
+      },
+      {
+        "id": "archive-005-5",
+        "text": "Super Glue was invented to close wounds on the battlefield.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was discovered by accident in 1942 while trying to make clear plastic gun sights.",
+        "funFact": "It was later really used to close wounds in the Vietnam War.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cyanoacrylate",
+          "https://lemelson.mit.edu/resources/harry-coover"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-10",
+    "caseNumber": 6,
+    "statements": [
+      {
+        "id": "archive-006-1",
+        "text": "The shortest war in history lasted less than an hour.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The Anglo-Zanzibar War of 1896 lasted about 38 to 45 minutes.",
+        "funFact": "Zanzibar surrendered after its palace was shelled.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War",
+          "https://archive.org/details/guinnessworldre000guin"
+        ]
+      },
+      {
+        "id": "archive-006-2",
+        "text": "France still used the guillotine in 1977.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The last execution by guillotine took place in Marseille in September 1977.",
+        "funFact": "France abolished the death penalty in 1981.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Guillotine",
+          "https://guillotine.dk/pages/history.html"
+        ]
+      },
+      {
+        "id": "archive-006-3",
+        "text": "A day on Mercury lasts longer than its year.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "From sunrise to sunrise takes 176 Earth days, one orbit only 88.",
+        "funFact": "Mercury is the smallest planet in the Solar System.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mercury_(planet)",
+          "http://www.planetary.org/explore/topics/compare_the_planets/terrestrial.html"
+        ]
+      },
+      {
+        "id": "archive-006-4",
+        "text": "The first photograph needed an exposure of only a few seconds.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "The oldest surviving photo, from the 1820s, needed hours or even days.",
+        "funFact": "It shows the view from a window in France.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras",
+          "https://www.photo-museum.org/niepce-invention-photography/"
+        ]
+      },
+      {
+        "id": "archive-006-5",
+        "text": "There is a cloud in space full of alcohol.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Sagittarius B2, near the centre of our galaxy, contains huge amounts of ethyl alcohol.",
+        "funFact": "It also contains ethyl formate, the chemical that gives raspberries their flavour.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sagittarius_B2",
+          "https://astronaut.com/raspberries-and-rum-sagittarius-b2/"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-11",
+    "caseNumber": 7,
+    "statements": [
+      {
+        "id": "archive-007-1",
+        "text": "The Romans had a goddess of the sewers.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Cloacina watched over the Cloaca Maxima, Rome’s great sewer.",
+        "funFact": "Parts of that sewer are still in use.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cloacina",
+          "https://brill.com/view/journals/mnem/9/1/article-p137_21.xml"
+        ]
+      },
+      {
+        "id": "archive-007-2",
+        "text": "Nintendo is older than the Eiffel Tower.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "The Eiffel Tower opened in March 1889, Nintendo was founded in September 1889.",
+        "funFact": "Nintendo began by making playing cards.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nintendo",
+          "https://web.archive.org/web/20160413060826/https://www.nintendo.co.jp/n05/index.html"
+        ]
+      },
+      {
+        "id": "archive-007-3",
+        "text": "Helium was discovered on the Sun before it was found on Earth.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Astronomers spotted it in sunlight in 1868, decades before finding it on Earth.",
+        "funFact": "Its name comes from Helios, the Greek god of the Sun.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Helium",
+          "https://babel.hathitrust.org/cgi/pt?id=umn.31951d000083928;view=1up;seq=763"
+        ]
+      },
+      {
+        "id": "archive-007-4",
+        "text": "Rats laugh when they are tickled.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "They make high-pitched chirps that humans cannot hear.",
+        "funFact": "They come back to the hands that tickle them.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Laughter_in_animals",
+          "Tickling in juvenile but not adult female rats conditions sexual partner preference"
+        ]
+      },
+      {
+        "id": "archive-007-5",
+        "text": "The Romans made their famous purple dye from crushed beetles.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It came from sea snails. Thousands were needed for a tiny amount of dye.",
+        "funFact": "It was so costly that it became the colour of emperors.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tyrian_purple",
+          "https://archive.org/details/dyesfromseasnail0000kass"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-12",
+    "caseNumber": 8,
+    "statements": [
+      {
+        "id": "archive-008-1",
+        "text": "Chess boxing is a real sport.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Fighters alternate between rounds of chess and rounds of boxing.",
+        "funFact": "You can win by checkmate or by knockout.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chess_boxing",
+          "https://www.espn.com/espn/eticket/story?page=chessboxing&redirected=true"
+        ]
+      },
+      {
+        "id": "archive-008-2",
+        "text": "The word “avocado” comes from an Aztec word for testicle.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "The Nahuatl word āhuacatl also meant testicle.",
+        "funFact": "Botanically, the avocado is a large berry.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Avocado",
+          "https://archive.org/details/vocabulariodela00platgoog/page/n287/mode/2up?q=Auacatl"
+        ]
+      },
+      {
+        "id": "archive-008-3",
+        "text": "Albert Einstein was offered the presidency of the USA.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "He was offered the presidency of Israel in 1952, and declined.",
+        "funFact": "He had lived in the USA since 1933.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/President_of_Israel",
+          "https://www.jewishvirtuallibrary.org/jsource/Politics/einsteinlet.html"
+        ]
+      },
+      {
+        "id": "archive-008-4",
+        "text": "Marie Curie’s notebooks are still too radioactive to handle without protection.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "They are kept in lead-lined boxes, and visitors must wear protective gear.",
+        "funFact": "She won Nobel Prizes in two different sciences.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Marie_Curie",
+          "http://gizmodo.com/marie-curies-100-year-old-notebook-is-still-too-radioac-1615847891"
+        ]
+      },
+      {
+        "id": "archive-008-5",
+        "text": "In 1967, an Australian prime minister went for a swim in the sea and was never seen again.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Harold Holt disappeared in rough surf near Melbourne. His body was never found.",
+        "funFact": "A swimming pool in Melbourne is named after him.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Harold_Holt",
+          "https://www.nine.com.au/australia-news/harold-holt-an-extraordinary-life-in-australian-politics-20171216-p5w3ho.html"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-13",
+    "caseNumber": 9,
+    "statements": [
+      {
+        "id": "archive-009-1",
+        "text": "A teaspoon of material from a neutron star would weigh about as much as a car.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It would weigh billions of tonnes.",
+        "funFact": "Some neutron stars spin hundreds of times a second.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Neutron_star",
+          "https://biologyinsights.com/how-dense-are-neutron-stars/"
+        ]
+      },
+      {
+        "id": "archive-009-2",
+        "text": "Some frogs freeze solid in winter and come back to life in spring.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "The wood frog survives with its heart stopped and much of its body frozen.",
+        "funFact": "Sugar in its cells works like antifreeze.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wood_frog",
+          "Wood frog adaptations to overwintering in Alaska: New limits to freezing tolerance."
+        ]
+      },
+      {
+        "id": "archive-009-3",
+        "text": "Oxford University is older than the Aztec Empire.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Teaching in Oxford began by 1096. The Aztecs founded their capital Tenochtitlan in 1325.",
+        "funFact": "Oxford is the oldest university in the English-speaking world.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/University_of_Oxford",
+          "http://www.ox.ac.uk/about/organisation/history"
+        ]
+      },
+      {
+        "id": "archive-009-4",
+        "text": "In 1919, a flood of maple syrup rushed through Boston and killed 21 people.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "It was molasses: a huge storage tank burst and sent a wave of it through the streets.",
+        "funFact": "Locals said the area smelled of molasses for decades.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+          "https://www.brighthub.com/education/homework-tips/articles/86176.aspx"
+        ]
+      },
+      {
+        "id": "archive-009-5",
+        "text": "Coffee was banned in Mecca in 1511.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Religious judges banned it for its stimulating effect. The ban was soon lifted.",
+        "funFact": "Coffee drinking began in Yemen.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_coffee",
+          "http://www.alwaraq.net/Core/waraq/bibliography_indetail?id=184"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-14",
+    "caseNumber": 10,
+    "statements": [
+      {
+        "id": "archive-010-1",
+        "text": "Tomatoes were first grown in Italy.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "They come from western South America and were first grown as food in Mexico.",
+        "funFact": "Europeans long thought tomatoes were poisonous.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tomato",
+          "Book: Smith 1994, p. 13"
+        ]
+      },
+      {
+        "id": "archive-010-2",
+        "text": "A penguin at a Scottish zoo has been knighted by the Norwegian army.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Sir Nils Olav, a king penguin at Edinburgh Zoo, is the mascot of the Norwegian King’s Guard.",
+        "funFact": "He has since been promoted several times.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nils_Olav",
+          "http://www.edinburghzoo.org.uk/sirnilsolav"
+        ]
+      },
+      {
+        "id": "archive-010-3",
+        "text": "The wasabi served with sushi outside Japan is usually horseradish dyed green.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Real wasabi is rare and expensive, so most is a mix of horseradish, mustard and green colouring.",
+        "funFact": "Real wasabi loses its flavour soon after it is grated.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wasabi",
+          "https://www.washingtonpost.com/news/wonk/wp/2014/10/15/why-the-wasabi-sushi-restaurants-serve-is-almost-never-actual-wasabi/"
+        ]
+      },
+      {
+        "id": "archive-010-4",
+        "text": "Sushi was first a way to preserve fish, and the rice was thrown away.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Fish was packed in fermented rice for months, and only the fish was eaten.",
+        "funFact": "Vinegared rice came much later.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sushi",
+          "Fish fermentation technology"
+        ]
+      },
+      {
+        "id": "archive-010-5",
+        "text": "Abraham Lincoln held a patent for a new kind of mousetrap.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "His patent was for a device to lift riverboats over shallow water. He is the only US president with a patent.",
+        "funFact": "He was the tallest US president.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+          "Book: Emerson 2009, pp. 27–28"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-15",
+    "caseNumber": 11,
+    "statements": [
+      {
+        "id": "archive-011-1",
+        "text": "The name of the dwarf planet Pluto was suggested by an 11-year-old girl.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Venetia Burney, from Oxford, proposed it in 1930. Her grandfather passed it on to astronomers.",
+        "funFact": "She lived to see Pluto reclassified as a dwarf planet in 2006.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Venetia_Burney",
+          "https://www.telegraph.co.uk/news/obituaries/science-obituaries/5280426/Venetia-Phair.html"
+        ]
+      },
+      {
+        "id": "archive-011-2",
+        "text": "The inventor of the Pringles can was buried in one.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Fredric Baur’s family put part of his ashes in a Pringles can in 2008.",
+        "funFact": "His children chose the original flavour.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fredric_Baur",
+          "https://web.archive.org/web/20120813161825/http://news.cincinnati.com/apps/pbcs.dll/article?AID=/20080531/NEWS0104/805310357/1060/NEWS01"
+        ]
+      },
+      {
+        "id": "archive-011-3",
+        "text": "Stonehenge is older than the Great Pyramid.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Its first stage was built around 3100 BC, the pyramid around 2560 BC.",
+        "funFact": "Some of its stones came from Wales, more than 200 km away.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stonehenge",
+          "https://news.bbc.co.uk/1/hi/sci/tech/7625145.stm"
+        ]
+      },
+      {
+        "id": "archive-011-4",
+        "text": "Lightning is cooler than the surface of the Sun.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Lightning heats the air to about 30,000 °C, about five times hotter than the Sun’s surface.",
+        "funFact": "The air expands so fast that it explodes outwards, which we hear as thunder.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lightning",
+          "https://weather.gov/safety/lightning-temperature"
+        ]
+      },
+      {
+        "id": "archive-011-5",
+        "text": "The first product ever scanned with a barcode was a can of Coca-Cola.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "It was a pack of Wrigley’s chewing gum, in an Ohio supermarket in 1974.",
+        "funFact": "That pack is now in a museum.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barcode",
+          "https://money.cnn.com/magazines/fortune/fortune_archive/2004/05/31/370719/index.htm"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-16",
+    "caseNumber": 12,
+    "statements": [
+      {
+        "id": "archive-012-1",
+        "text": "An Australian turtle can breathe through its bottom.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The Fitzroy River turtle takes up to 70% of its oxygen from the water through its cloaca.",
+        "funFact": "This lets it stay underwater for up to three weeks.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fitzroy_River_turtle",
+          "https://web.archive.org/web/20181024120237/http://www.fba.org.au:80/wordpress/wp-content/uploads/2013/08/BeastsoftheBasin-FactFiles.pdf"
+        ]
+      },
+      {
+        "id": "archive-012-2",
+        "text": "The word “shampoo” comes from a French word meaning to foam.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It comes from Hindi “chāmpo”, meaning to press or knead.",
+        "funFact": "It reached Britain in the 18th century.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shampoo",
+          "transliteration, hi, ISO, cā̃pō (lang, hi, चाँपो) is the imperative of transliteration, hi, ISO, cā̃pnā (lan"
+        ]
+      },
+      {
+        "id": "archive-012-3",
+        "text": "The cartoon dog Pluto was named first, and the dwarf planet was named after him.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was the other way round: the planet was named in 1930, and Disney’s dog got the name in 1931.",
+        "funFact": "In his first film, in 1930, the dog was called Rover.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pluto_(Disney)",
+          "Boyle, Alan (2009). The Case for Pluto: How a Little Planet Made a Big Difference. Hoboken, New Jersey: John Wiley &"
+        ]
+      },
+      {
+        "id": "archive-012-4",
+        "text": "Mark Twain was born and died in years when Halley’s Comet appeared.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "He was born in 1835 and died in 1910, as he had predicted.",
+        "funFact": "The comet returns about every 76 years.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mark_Twain",
+          "https://www.pbs.org/newshour/health/mark-twains-weird-but-perfect-ending"
+        ]
+      },
+      {
+        "id": "archive-012-5",
+        "text": "An astronaut smuggled a corned beef sandwich into space.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "John Young hid it in his spacesuit on Gemini 3 in 1965.",
+        "funFact": "Crumbs floating around the cabin worried NASA.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/John_Young_(astronaut)",
+          "Forever Young: A Life of Adventure in Air and Space"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-17",
+    "caseNumber": 13,
+    "statements": [
+      {
+        "id": "archive-013-1",
+        "text": "Each cashew nut grows hanging from the bottom of a fruit.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "The nut hangs below a fleshy “cashew apple”.",
+        "funFact": "Its shell contains a skin irritant related to poison ivy.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cashew",
+          "https://hort.purdue.edu/newcrop/morton/cashew_apple.html"
+        ]
+      },
+      {
+        "id": "archive-013-2",
+        "text": "After a public vote, a British research ship was officially named Boaty McBoatface.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The ship was named RRS Sir David Attenborough. The name Boaty McBoatface went to one of its small submarines.",
+        "funFact": "The poll inspired many copycat names.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Boaty_McBoatface",
+          "https://www.telegraph.co.uk/science/2016/05/06/boatymcboatface-to-live-on-as-yellow-submarine-science-minister/"
+        ]
+      },
+      {
+        "id": "archive-013-3",
+        "text": "Picasso was questioned by police after the Mona Lisa was stolen.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "When it vanished from the Louvre in 1911, suspicion briefly fell on him.",
+        "funFact": "The real thief was a museum worker.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "https://books.google.com/books?id=UmaaVuZMCAkC"
+        ]
+      },
+      {
+        "id": "archive-013-4",
+        "text": "On hot days, the top of the Eiffel Tower leans towards the sun.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It leans away from the sun, by up to 18 cm, because the sunny side of the iron expands.",
+        "funFact": "It is repainted by hand about every seven years.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Eiffel_Tower",
+          "https://books.google.com/books?id=zojzUU976h0C&pg=PA66"
+        ]
+      },
+      {
+        "id": "archive-013-5",
+        "text": "Neptune completed its first orbit since its discovery only in 2011.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It was discovered in 1846, and one orbit takes about 165 years.",
+        "funFact": "It was found through mathematics before anyone saw it.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Neptune",
+          "https://www.theguardian.com/science/2011/jul/10/neptune-orbit-anniversary-astronomy"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-18",
+    "caseNumber": 14,
+    "statements": [
+      {
+        "id": "archive-014-1",
+        "text": "Astronauts grow taller in space.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Without gravity the spine stretches, and they grow about 2.5 cm. They shrink back on Earth.",
+        "funFact": "Their muscles and bones also weaken in space.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Effect_of_spaceflight_on_the_human_body",
+          "https://history.nasa.gov/SP-4219/Contents.html"
+        ]
+      },
+      {
+        "id": "archive-014-2",
+        "text": "The five Olympic rings stand for five cities that hosted the Games.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "They stand for the five inhabited continents taking part.",
+        "funFact": "Pierre de Coubertin designed them in 1913.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Olympic_symbols",
+          "https://olympics.com/ioc/faq/olympic-symbol-and-identity/what-is-the-meaning-of-the-olympic-rings"
+        ]
+      },
+      {
+        "id": "archive-014-3",
+        "text": "The dot over the letter i is called a tittle.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "The word also covers the dot over j.",
+        "funFact": "It survives in the phrase “every jot and tittle”.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tittle",
+          "https://web.archive.org/web/20140227092219/http://www.oxforddictionaries.com/us/words/is-there-a-name-for-the-dot-above-the-letters-i-and-j"
+        ]
+      },
+      {
+        "id": "archive-014-4",
+        "text": "Scotland’s national animal is the unicorn.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The unicorn has been a Scottish symbol since the 12th century.",
+        "funFact": "It is shown in chains on the royal coat of arms.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/National_symbols_of_Scotland",
+          "https://www.scotsman.com/lifestyle/why-is-the-unicorn-scotland-s-national-animal-1-3953188"
+        ]
+      },
+      {
+        "id": "archive-014-5",
+        "text": "Tardigrades have survived exposure to open space.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "In 2007, some survived ten days outside a spacecraft in orbit.",
+        "funFact": "They can survive being frozen to near absolute zero.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tardigrade",
+          "http://serc.carleton.edu/microbelife/topics/tardigrade/index.html"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-19",
+    "caseNumber": 15,
+    "statements": [
+      {
+        "id": "archive-015-1",
+        "text": "A chicken in the USA lived for 18 months without a head.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "In 1945, Mike the Headless Chicken survived because most of his brain stem was left intact.",
+        "funFact": "His owner fed him with a dropper and took him on tour.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+          "https://www.miketheheadlesschicken.org"
+        ]
+      },
+      {
+        "id": "archive-015-2",
+        "text": "In 1518, hundreds of people in Strasbourg danced for days without being able to stop.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The “dancing plague” went on for weeks, and nobody knows for sure what caused it.",
+        "funFact": "The authorities first hired musicians, thinking more dancing would cure it.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+          "http://dsc.discovery.com/news/2008/08/01/dancing-death-mystery.html"
+        ]
+      },
+      {
+        "id": "archive-015-3",
+        "text": "Thomas Edison built a metal detector to find a bullet in a US president.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was Alexander Graham Bell, searching for the bullet in President Garfield in 1881.",
+        "funFact": "The search failed, partly because of the metal springs in the bed.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Metal_detector",
+          "http://www.scitechantiques.com/belldiscovery/"
+        ]
+      },
+      {
+        "id": "archive-015-4",
+        "text": "Most of an octopus’s neurons are in its arms, not its brain.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "About two thirds of its neurons sit in the arms, which can act on their own.",
+        "funFact": "Octopuses have three hearts and blue blood.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Octopus",
+          "An Embodied View of Octopus Neurobiology"
+        ]
+      },
+      {
+        "id": "archive-015-5",
+        "text": "Giraffes have more bones in their neck than humans.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "Both have seven neck vertebrae. A giraffe’s are just much longer.",
+        "funFact": "A giraffe’s tongue is about 50 cm long.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Giraffe",
+          "The giraffe (Giraffa camelopardalis) cervical vertebral column: A heuristic example in understanding evolutionary processes?"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-20",
+    "caseNumber": 16,
+    "statements": [
+      {
+        "id": "archive-016-1",
+        "text": "The “Year Without a Summer” in 1816 was caused by the eruption of Krakatoa.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was caused by the eruption of Mount Tambora in Indonesia in 1815.",
+        "funFact": "Snow fell in New England in June.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+          "http://www.bellrock.org.uk/misc/misc_year.htm"
+        ]
+      },
+      {
+        "id": "archive-016-2",
+        "text": "Tug of war used to be an Olympic sport.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It was part of the Summer Olympics from 1900 to 1920.",
+        "funFact": "Great Britain won the most medals.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tug_of_war",
+          "Athletic Sports at Aston Lower Grounds, Birmingham Daily Post, 23 June 1879, p8"
+        ]
+      },
+      {
+        "id": "archive-016-3",
+        "text": "A flight attendant survived a fall of over 10,000 metres by landing in a lake.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Vesna Vulović was trapped in the tail of the plane, which hit a snowy mountainside.",
+        "funFact": "It is still the record for surviving a fall without a parachute.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87",
+          "https://www.nytimes.com/2016/12/28/world/europe/vesna-vulovic-died-flight-attendant-in-plunge.html"
+        ]
+      },
+      {
+        "id": "archive-016-4",
+        "text": "An American park ranger was struck by lightning seven times and survived all of them.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Roy Sullivan was hit seven times between 1942 and 1977.",
+        "funFact": "One strike set his hair on fire.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Roy_Sullivan",
+          "https://archive.org/details/guinnessworldrec00enfi/page/36"
+        ]
+      },
+      {
+        "id": "archive-016-5",
+        "text": "The platypus glows under ultraviolet light.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Its fur shines blue-green under UV light.",
+        "funFact": "Scientists only noticed this in 2020.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Platypus",
+          "Biofluorescence in the platypus (Ornithorhynchus anatinus)"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-21",
+    "caseNumber": 17,
+    "statements": [
+      {
+        "id": "archive-017-1",
+        "text": "The word “nerd” first appeared in a Dr. Seuss book.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It appeared in If I Ran the Zoo in 1950, as the name of a creature.",
+        "funFact": "The book also features a “Seersucker”.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nerd",
+          "http://www.merriam-webster.com/dictionary/nerd"
+        ]
+      },
+      {
+        "id": "archive-017-2",
+        "text": "An American farmer had hiccups for 68 years.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Charles Osborne hiccuped from 1922 to 1990.",
+        "funFact": "It started when a hog fell on him.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charles_Osborne_(hiccups)",
+          "https://www.guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups"
+        ]
+      },
+      {
+        "id": "archive-017-3",
+        "text": "Listerine was first sold as a mouthwash.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It was first sold as a surgical antiseptic. It was later sold as a floor cleaner, too.",
+        "funFact": "It is named after the surgeon Joseph Lister.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Listerine",
+          "http://www.chemheritage.org/discover/online-resources/thanks-to-chemistry/listerine.aspx"
+        ]
+      },
+      {
+        "id": "archive-017-4",
+        "text": "Play-Doh was invented as a wallpaper cleaner.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It cleaned soot off wallpaper before it was sold as a toy in the 1950s.",
+        "funFact": "More than 3 billion cans have been sold.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Play-Doh",
+          "https://books.google.com/books?id=jftapGDTmYUC&pg=PA115"
+        ]
+      },
+      {
+        "id": "archive-017-5",
+        "text": "A shark in the Arctic can live for about 400 years.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Greenland sharks are the longest-living vertebrates known.",
+        "funFact": "Their age was worked out from the lenses of their eyes.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Greenland_shark",
+          "https://www.science.org/doi/10.1126/science.aaf1703"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-22",
+    "caseNumber": 18,
+    "statements": [
+      {
+        "id": "archive-018-1",
+        "text": "A bear served in the Polish army in World War II and was promoted to sergeant.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Wojtek was enlisted as a private and later promoted to corporal.",
+        "funFact": "He is said to have carried ammunition crates in battle.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wojtek_(bear)",
+          "http://www.tvp.info/15256579/pomnik-legendarnego-niedzwiedzia-wojtka-stanal-w-krakowie"
+        ]
+      },
+      {
+        "id": "archive-018-2",
+        "text": "The chainsaw was invented to cut blocks of ice.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was invented by Scottish doctors to help with difficult childbirths.",
+        "funFact": "Early models were cranked by hand.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chainsaw",
+          "The Chain Saw – A Scottish Invention"
+        ]
+      },
+      {
+        "id": "archive-018-3",
+        "text": "In World War II, a US scientist trained pigeons to steer missiles.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "B. F. Skinner’s pigeons pecked at a screen to guide the bomb.",
+        "funFact": "The project was cancelled, but the pigeons kept their skills for years.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Project_Pigeon",
+          "Book: Wolf 2021, p. 142"
+        ]
+      },
+      {
+        "id": "archive-018-4",
+        "text": "The US military tested bombs carried by bats, which set fire to one of its own air bases.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Escaped bats with small firebombs burned an auxiliary air base in New Mexico in 1943.",
+        "funFact": "The project used Mexican free-tailed bats.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bat_bomb",
+          "Einstein's Refrigerator: And Other Stories from the Flip Side of History"
+        ]
+      },
+      {
+        "id": "archive-018-5",
+        "text": "The CIA wired a cat with a microphone and used it to spy on Soviet diplomats for a year.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The “Acoustic Kitty” project was abandoned without any successful mission.",
+        "funFact": "The cat had a microphone in its ear and an antenna in its tail.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Acoustic_Kitty",
+          "TV series \"The World's Weirdest Weapons\", season 1, episode 6: \"Weapons Of The Superspies\", Yesterday TV"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-23",
+    "caseNumber": 19,
+    "statements": [
+      {
+        "id": "archive-019-1",
+        "text": "A day on Venus lasts longer than its year.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Venus turns once in 243 Earth days but orbits the Sun in 225.",
+        "funFact": "Venus also spins backwards.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Venus",
+          "https://earthsky.org/space/venus-length-of-day-spin-rate-axial-tilt-radio-waves/"
+        ]
+      },
+      {
+        "id": "archive-019-2",
+        "text": "In 1962, a laughter epidemic in Tanzania closed schools.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "The Tanganyika laughter epidemic spread through villages and forced 14 schools to close.",
+        "funFact": "It lasted for months.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tanganyika_laughter_epidemic",
+          "Little Green Men, Meowing Nuns and Head-Hunting Panics: A Study of Mass Psychogenic Illness and Social Delusion"
+        ]
+      },
+      {
+        "id": "archive-019-3",
+        "text": "The first item ever sold on eBay was a used toothbrush.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was a broken laser pointer, sold for $14.83.",
+        "funFact": "The buyer collected broken laser pointers.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/eBay",
+          "https://www.forbes.com/sites/davidseideman/2014/05/20/part-2-how-to-hit-a-home-run-selling-on-ebay/"
+        ]
+      },
+      {
+        "id": "archive-019-4",
+        "text": "The word “quarantine” comes from the Italian for “fourteen days”.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "It comes from “quaranta giorni”, forty days, the time ships had to wait in Venice.",
+        "funFact": "The rule was meant to keep out the plague.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Quarantine",
+          "https://linkinghub.elsevier.com/retrieve/pii/B9780323953894000153"
+        ]
+      },
+      {
+        "id": "archive-019-5",
+        "text": "The clouds of Uranus contain the gas that makes rotten eggs smell.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Its upper clouds contain hydrogen sulfide.",
+        "funFact": "Uranus spins on its side.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Uranus",
+          "Dynamics of cloud features on Uranus"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-24",
+    "caseNumber": 20,
+    "statements": [
+      {
+        "id": "archive-020-1",
+        "text": "A baboon worked as a railway signalman in South Africa for nine years.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Jack helped his disabled owner change the signals and reportedly never made a mistake.",
+        "funFact": "He was paid 20 cents a day and half a bottle of beer a week.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jack_(baboon)",
+          "Book: Conway Morris 2003, p. 242"
+        ]
+      },
+      {
+        "id": "archive-020-2",
+        "text": "A self-declared “Emperor of the United States” printed money that no shop would accept.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Emperor Norton’s banknotes were accepted in the places he visited in San Francisco.",
+        "funFact": "He once ordered Congress to be dissolved.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Emperor_Norton",
+          "https://www.coinworld.com/news/us-coins/2014/06/Emperor-Norton-the-man-his-money-and-a-bridge.all.html"
+        ]
+      },
+      {
+        "id": "archive-020-3",
+        "text": "Samsung started out selling dried fish and noodles.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "It was founded in 1938 as a small trading company.",
+        "funFact": "Samsung means “three stars”.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Samsung",
+          "http://www.samsung.com/us/aboutsamsung/corporateprofile/history06.html"
+        ]
+      },
+      {
+        "id": "archive-020-4",
+        "text": "In 1858, Parliament’s curtains were soaked in chemicals to block the smell of the Thames.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "During the “Great Stink”, the Thames smelled so bad that the curtains were soaked in chloride of lime.",
+        "funFact": "It led to London’s modern sewer system.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Great_Stink",
+          "http://www.parliament.uk/business/publications/parliamentary-archives/archives-highlights/archives-parliament-and-the-thames/"
+        ]
+      },
+      {
+        "id": "archive-020-5",
+        "text": "In 1924, a dog was sentenced to life in prison for killing a governor’s cat.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "The governor sent Pep to the prison as a mascot. The murder story was a newspaper joke.",
+        "funFact": "Pep got a prison number, like the inmates.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pep_(dog)",
+          "https://www.newspapers.com/image/618294192/?terms=Pep%20killed%20cat&match=1"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-25",
+    "caseNumber": 21,
+    "statements": [
+      {
+        "id": "archive-021-1",
+        "text": "Paper tissues began as filters for car engines.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "They grew out of a cotton substitute used in gas mask filters in World War I.",
+        "funFact": "Kleenex was first sold for removing make-up.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kleenex",
+          "https://www.kleenex.co.uk/history/"
+        ]
+      },
+      {
+        "id": "archive-021-2",
+        "text": "A Roman emperor ordered his soldiers to collect seashells as war booty.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Caligula called the shells the “spoils of the sea”.",
+        "funFact": "He also wanted to make his horse a consul.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Caligula",
+          "Book: Wiedemann 1996, p. 228"
+        ]
+      },
+      {
+        "id": "archive-021-3",
+        "text": "One man survived both atomic bombs.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Tsutomu Yamaguchi was in Hiroshima on business and then went home to Nagasaki.",
+        "funFact": "He lived to the age of 93.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi",
+          "http://www.columbia.edu/cu/news/06/08/twicesurvived.html"
+        ]
+      },
+      {
+        "id": "archive-021-4",
+        "text": "The Hundred Years’ War lasted exactly 100 years.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It lasted 116 years, from 1337 to 1453.",
+        "funFact": "There were long truces in between.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hundred_Years'_War",
+          "Pitirim Sorokin, \"Social and Cultural Dynamics,\" vol. 3, pp. 548–549, 560."
+        ]
+      },
+      {
+        "id": "archive-021-5",
+        "text": "In early modern Europe, powder made from Egyptian mummies was sold as medicine.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Ground-up mummies, called mummia, were taken against all kinds of illness.",
+        "funFact": "Demand was so high that fake mummies were made from fresh corpses.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mummia",
+          "https://books.google.com/books?id=hODv3qA3FZ4C&q=mummia+aphrodisiac&pg=PA95"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-26",
+    "caseNumber": 22,
+    "statements": [
+      {
+        "id": "archive-022-1",
+        "text": "Nokia started as a paper mill.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It began in 1865 as a wood pulp mill in Finland.",
+        "funFact": "It also made rubber boots and car tyres.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nokia",
+          "http://www.ytj.fi/yritystiedot.aspx?yavain=20939&kielikoodi=1&tarkiste=FD3B80E3D3656AD15912547886CEFA0227C1A07F&path=1547;1631;1678"
+        ]
+      },
+      {
+        "id": "archive-022-2",
+        "text": "In the year 897, a dead pope was dug up and put on trial.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "In the Cadaver Synod, Pope Stephen VI had Formosus’s corpse dressed and questioned.",
+        "funFact": "Formosus was found guilty.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cadaver_Synod",
+          "http://www.atlasobscura.com/articles/morbid-monday-cadaver-synod"
+        ]
+      },
+      {
+        "id": "archive-022-3",
+        "text": "A jockey once won a horse race after he had died during it.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Frank Hayes had a heart attack during the race in 1923, but stayed in the saddle.",
+        "funFact": "It was the first race he ever won.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Frank_Hayes_(jockey)",
+          "https://www.nytimes.com/1923/06/05/archives/jockey-dies-as-he-wins-his-first-race-hayes-collapses-passing-the.html"
+        ]
+      },
+      {
+        "id": "archive-022-4",
+        "text": "The first person to go over Niagara Falls in a barrel was a young stuntman.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It was Annie Edson Taylor, a 63-year-old schoolteacher, in 1901.",
+        "funFact": "She made the trip on her 63rd birthday.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Annie_Edson_Taylor",
+          "https://web.archive.org/web/20110723064351/http://www.niagarafallslive.com/daredevils_of_niagara_falls.htm"
+        ]
+      },
+      {
+        "id": "archive-022-5",
+        "text": "An astronomer’s pet elk died after drinking beer and falling down the stairs.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Tycho Brahe’s elk drank too much beer at a castle and fell.",
+        "funFact": "Tycho also wore a metal nose.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tycho_Brahe",
+          "Book: Dreyer 1890, p. 210"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-27",
+    "caseNumber": 23,
+    "statements": [
+      {
+        "id": "archive-023-1",
+        "text": "The punch of a mantis shrimp accelerates faster than a pistol bullet.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It is fast, but a pistol bullet accelerates about four times faster.",
+        "funFact": "Their eyes have far more types of colour receptors than ours.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mantis_shrimp",
+          "https://www.academia.edu/82673623"
+        ]
+      },
+      {
+        "id": "archive-023-2",
+        "text": "In Australia, killer whales used to help whalers hunt other whales.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "In Eden, orcas herded whales into the bay and were rewarded with the tongue and lips.",
+        "funFact": "The skeleton of one, Old Tom, is in a museum.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Old_Tom_(orca)",
+          "https://archive.org/details/whalesdolphinsse0000gask/page/120"
+        ]
+      },
+      {
+        "id": "archive-023-3",
+        "text": "In 1926, the crime writer Agatha Christie vanished for 11 days.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "She was found in a hotel in Harrogate, registered under another name.",
+        "funFact": "She never explained what happened.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Agatha_Christie",
+          "https://blog.perapalace.com/en/story-of-pera/agatha-christie-and-the-story-of-her-lost-11-days/",
+          "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie"
+        ]
+      },
+      {
+        "id": "archive-023-4",
+        "text": "A Japanese soldier fought on until 1974, when he heard on the radio that the war was over.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Hiroo Onoda only gave up when his former commander flew out to order him to.",
+        "funFact": "He spent 29 years in the Philippines.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hiroo_Onoda"
+        ]
+      },
+      {
+        "id": "archive-023-5",
+        "text": "Charles Darwin refused to eat any animal he had studied.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "At Cambridge he was in a club that ate unusual animals, and he ate many he later described.",
+        "funFact": "He ate armadillo and rhea on his voyage.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Charles_Darwin",
+          "https://www.npr.org/sections/thesalt/2015/08/12/430075644/dining-like-darwin-when-scientists-swallow-their-subjects"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-28",
+    "caseNumber": 24,
+    "statements": [
+      {
+        "id": "archive-024-1",
+        "text": "The Olympics once gave medals for painting and poetry.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Art competitions were part of the Games from 1912 to 1948.",
+        "funFact": "Pierre de Coubertin, who revived the Olympics, won a gold for poetry himself.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics",
+          "The forgotten Olympic art competitions: the story of the Olympic art competitions of the 20th century"
+        ]
+      },
+      {
+        "id": "archive-024-2",
+        "text": "A pigeon received a French medal for saving almost 200 soldiers.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Cher Ami carried a message that saved 194 American soldiers in 1918.",
+        "funFact": "It lost a leg on the way.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cher_Ami",
+          "https://www.smithsonianmag.com/smithsonian-institution/cher-ami-the-iconic-world-war-i-carrier-pigeon-makes-his-debut-at-carnegie-hall-180983212/"
+        ]
+      },
+      {
+        "id": "archive-024-3",
+        "text": "Lord Byron kept a wolf at university because dogs were not allowed.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was a tame bear.",
+        "funFact": "He said the bear should apply for a college fellowship.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lord_Byron",
+          "\"I have got a new friend, the finest in the world, a tame bear. When I brought him here, they asked me what I meant to d"
+        ]
+      },
+      {
+        "id": "archive-024-4",
+        "text": "The winner of the 1904 Olympic marathon was given rat poison during the race.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Thomas Hicks’s helpers gave him strychnine mixed with brandy as a stimulant.",
+        "funFact": "The runner who crossed the line first had dropped out after 9 miles.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thomas_Hicks_(athlete)",
+          "https://www.newscientist.com/article/mg18324595-900-marathon-madness/"
+        ]
+      },
+      {
+        "id": "archive-024-5",
+        "text": "The world’s longest beard was burned when its owner died.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Hans Langseth’s 5.3 m beard is kept at the Smithsonian.",
+        "funFact": "He started growing it at 19 and never shaved again.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hans_Langseth",
+          "https://books.google.com/books?id=Vv77SrfNjFMC&pg=PA155"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-29",
+    "caseNumber": 25,
+    "statements": [
+      {
+        "id": "archive-025-1",
+        "text": "The Swedish warship Vasa sank in its first battle.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It sank on its maiden voyage after sailing about 1,300 metres.",
+        "funFact": "It was raised in 1961 and is now in a museum.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vasa_(ship)",
+          "Book: Rising 2025"
+        ]
+      },
+      {
+        "id": "archive-025-2",
+        "text": "A distillery cat in Scotland caught almost 29,000 mice.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Towser holds the world record for mice caught.",
+        "funFact": "A statue of her stands at the distillery.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Towser_the_Mouser",
+          "http://www.guinnessworldrecords.com/world-records/10000/greatest-mouser"
+        ]
+      },
+      {
+        "id": "archive-025-3",
+        "text": "An uninhabited rock in the Caribbean has had a line of “kings”, several of them writers.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "The title “King of Redonda” has been passed on since the 19th century.",
+        "funFact": "The rock is home to goats and seabirds.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kingdom_of_Redonda",
+          "http://www.alangullette.com/lit/shiel/essays/RedondaNotes.htm"
+        ]
+      },
+      {
+        "id": "archive-025-4",
+        "text": "Alan Turing wrote a chess program before any computer could run it, so he played it by hand.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "He worked out each move on paper, which could take up to 30 minutes.",
+        "funFact": "It lost its recorded game in 29 moves.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Turochamp",
+          "Beavers, pp. 644–650"
+        ]
+      },
+      {
+        "id": "archive-025-5",
+        "text": "Phineas Gage lived for 50 more years after an iron rod went through his head.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "He lived for about 12 more years and died in 1860.",
+        "funFact": "The rod was buried with him and later put in a museum.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Phineas_Gage"
+        ]
+      }
+    ]
+  }
+]

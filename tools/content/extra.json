@@ -1,0 +1,365 @@
+{
+ "Cairo": {
+  "urls": [
+   "https://en.wikipedia.org/wiki/Tokyo"
+  ],
+  "note": "Coordinates (Wikipedia): Cairo 30°02′N, Tokyo 35°41′N"
+ },
+ "Calgary": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/175342",
+   "https://www.openstreetmap.org/relation/3227127"
+  ],
+  "note": "Map check (OpenStreetMap): London 51.51°, -0.13°; Calgary 51.05°, -114.06°"
+ },
+ "Windsor, Ontario": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/7025718",
+   "https://www.openstreetmap.org/relation/134591"
+  ],
+  "note": "Map check (OpenStreetMap): Windsor, Ontario 42.29°, -82.98°; Detroit 42.33°, -83.05°"
+ },
+ "Atlanta": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/119557",
+   "https://www.openstreetmap.org/relation/134591"
+  ],
+  "note": "Map check (OpenStreetMap): Atlanta 33.75°, -84.39°; Detroit 42.33°, -83.05°"
+ },
+ "Beijing": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/912940",
+   "https://www.openstreetmap.org/relation/62422"
+  ],
+  "note": "Map check (OpenStreetMap): Beijing 39.91°, 116.39°; Berlin 52.52°, 13.4°"
+ },
+ "Ka Lae": {
+  "urls": [
+   "https://www.openstreetmap.org/node/7727247934",
+   "https://www.openstreetmap.org/relation/3661510"
+  ],
+  "note": "Map check (OpenStreetMap): Ka Lae, Hawaii 18.95°, -155.63°; Key West 24.55°, -81.8°"
+ },
+ "Reno, Nevada": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/170120",
+   "https://www.openstreetmap.org/relation/207359"
+  ],
+  "note": "Map check (OpenStreetMap): Reno, Nevada 39.53°, -119.81°; Los Angeles 34.05°, -118.24°"
+ },
+ "Toronto": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/324211",
+   "https://www.openstreetmap.org/relation/44741"
+  ],
+  "note": "Map check (OpenStreetMap): Toronto 43.65°, -79.38°; Venice, Italy 45.44°, 12.33°"
+ },
+ "Ottawa": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/4136816",
+   "https://www.openstreetmap.org/relation/71525"
+  ],
+  "note": "Map check (OpenStreetMap): Ottawa 45.42°, -75.69°; Paris 48.85°, 2.35°"
+ },
+ "Rome": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/41485",
+   "https://www.openstreetmap.org/relation/175905"
+  ],
+  "note": "Map check (OpenStreetMap): Rome 41.89°, 12.48°; New York City 40.71°, -74.01°"
+ },
+ "Edinburgh": {
+  "urls": [
+   "https://en.wikipedia.org/wiki/Moscow"
+  ],
+  "note": "Coordinates (Wikipedia): Edinburgh 55°57′N, Moscow 55°45′N"
+ },
+ "Algeria": {
+  "urls": [
+   "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/dyb2021/table03.pdf"
+  ]
+ },
+ "Queen (chess)": {
+  "urls": [
+   "http://www.chessvariants.org/piececlopedia.dir/ferz.html"
+  ]
+ },
+ "Aleutian Islands": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/1303466",
+   "https://www.openstreetmap.org/way/22325160"
+  ],
+  "note": "Map check (OpenStreetMap): Semisopochnoi Island 179.63°E, Amatignak Island 179.11°W"
+ },
+ "Prime meridian (Greenwich)": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/1311341",
+   "https://www.openstreetmap.org/relation/192756"
+  ],
+  "note": "Map check (OpenStreetMap): Spain spans 18.39°W to 4.59°E, Algeria 8.67°W to 12.00°E"
+ },
+ "Time in Russia": {
+  "urls": [
+   "http://www.timeanddate.com/time/zone/russia"
+  ]
+ },
+ "Panama Canal": {
+  "urls": [
+   "https://www.openstreetmap.org/node/339209702",
+   "https://www.openstreetmap.org/node/2606132097"
+  ],
+  "note": "Map check (OpenStreetMap): Colón 9.36°, -79.9°; Balboa 8.95°, -79.55°"
+ },
+ "Sri Lanka": {
+  "urls": [
+   "https://www.openstreetmap.org/relation/536807"
+  ],
+  "note": "Map check (OpenStreetMap): Sri Lanka spans 5.72°N to 10.04°N"
+ },
+ "Equator": {
+  "urls": [
+   "https://www.openstreetmap.org/node/353039871"
+  ],
+  "note": "Map check (OpenStreetMap): India’s southern tip, Kanyakumari, 8.08°N"
+ },
+ "Monaco": {
+  "urls": [
+   "https://en.wikipedia.org/wiki/Central_Park",
+   "http://www.centralparknyc.org/about/about-cpc/"
+  ],
+  "note": "Central Park: 843 acres ≈ 3.41 km²"
+ },
+ "Mediterranean Sea": {
+  "urls": [
+   "https://en.wikipedia.org/wiki/Atlantic_Ocean"
+  ],
+  "note": "Atlantic surface salinity: 3.3–3.7%; Mediterranean: about 3.8%"
+ },
+ "Tenochtitlan": {
+  "urls": [
+   "https://en.wikipedia.org/wiki/University_of_Oxford",
+   "http://www.ox.ac.uk/about/organisation/history"
+  ],
+  "note": "Oxford: teaching from about 1096"
+ },
+ "List of countries by length of coastline": {
+  "urls": [
+   "The World Factbook (CIA), field “Coastline”"
+  ]
+ },
+ "Quoddy Head State Park": {
+  "urls": [],
+  "note": "Distance check: West Quoddy Head (Maine) to the nearest African coast about 5,080 km; Cape Cod (Massachusetts) about 5,300 km; Montauk (New York) about 5,460 km"
+ },
+ "noCite": [
+  "Cairo",
+  "Calgary",
+  "Windsor, Ontario",
+  "Atlanta",
+  "Beijing",
+  "Ka Lae",
+  "Reno, Nevada",
+  "Toronto",
+  "Ottawa",
+  "Rome",
+  "Edinburgh",
+  "Switzerland",
+  "Canada",
+  "Sri Lanka",
+  "Panama Canal",
+  "List of countries by length of coastline",
+  "Harvard University",
+  "Atlanta",
+  "Kazakhstan",
+  "Iceland",
+  "Mount Scenery",
+  "Tug of war at the Summer Olympics",
+  "Coober Pedy",
+  "Anna Creek Station",
+  "Ōkunoshima",
+  "Centralia, Pennsylvania",
+  "Chess boxing",
+  "Marie Curie",
+  "Boring, Oregon",
+  "Fujisan Hongū Sengen Taisha"
+ ],
+ "Ecuador": {
+  "urls": [
+   "https://dle.rae.es/ecuador"
+  ],
+  "note": "Spanish dictionary (RAE): ecuador = equator (“ecuador terrestre”)"
+ },
+ "Bolivia": {
+  "urls": [
+   "https://www.constituteproject.org/constitution/Bolivia_2009"
+  ],
+  "note": "Constitution, Art. 6: “Sucre is the Capital of Bolivia.”"
+ },
+ "Time in France": {
+  "urls": [
+   "https://www.timeanddate.com/time/zone/france"
+  ],
+  "note": "timeanddate: France 12 standard times, Russia and the USA 11 each"
+ },
+ "Woolly mammoth": {
+  "urls": [
+   "https://web.archive.org/web/20150630060405/http://www.heritagedaily.com/2013/11/mammoths-still-walked-the-earth-when-the-great-pyramids-were-being-built/100307"
+  ]
+ },
+ "Galileo's paradox": {
+  "urls": [
+   "Galileo Galilei, Dialogues Concerning Two New Sciences (1638), transl. Crew and de Salvio, Dover 1954, pp. 31–33"
+  ]
+ },
+ "Harvard University": {
+  "urls": [
+   "https://www.harvard.edu/about/history/",
+   "https://en.wikipedia.org/wiki/History_of_calculus"
+  ],
+  "note": "Calculus: developed by Newton and Leibniz in the later 17th century"
+ },
+ "Shark": {
+  "urls": [
+   "https://en.wikipedia.org/wiki/Tree"
+  ],
+  "note": "Tree: the earliest trees evolved around 400 million years ago"
+ },
+ "Cleopatra": {
+  "urls": [
+   "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+   "https://en.wikipedia.org/wiki/Apollo_11"
+  ],
+  "note": "Great Pyramid: 26th century BC; Cleopatra’s reign: 51–30 BC; Moon landing: 1969"
+ },
+ "Fax": {
+  "urls": [
+   "https://en.wikipedia.org/wiki/Invention_of_the_telephone"
+  ],
+  "note": "Telephone: Bell’s patent application, 14 February 1876"
+ },
+ "Kazakhstan": {
+  "urls": [
+   "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/dyb2021/table03.pdf"
+  ],
+  "note": "UN Demographic Yearbook: surface areas by country"
+ },
+ "Iceland": {
+  "urls": [
+   "Book: Rae, Earthquakes and Volcanoes (2008), p. 9"
+  ]
+ },
+ "Mount Scenery": {
+  "urls": [
+   "https://www.openstreetmap.org/node/12957936110",
+   "https://www.openstreetmap.org/node/98262351"
+  ],
+  "note": "Map check (OpenStreetMap): Mount Scenery 870 m, Vaalserberg 323 m"
+ },
+ "Tug of war at the Summer Olympics": {
+  "urls": [
+   "https://www.olympedia.org/sports/TOW"
+  ]
+ },
+ "urlFix": {
+  "http://www.centralparknyc.org/about/about-cpc/": "https://web.archive.org/web/20160915225406/http://www.centralparknyc.org/about/about-cpc/",
+  "http://www.saint-barth-saint-martin.gouv.fr/content/download/6669/37749/file/3_Note%20M%C3%A9thodologique.pdf": "https://web.archive.org/web/20230225013007/http://www.saint-barth-saint-martin.gouv.fr/content/download/6669/37749/file/3_Note%20M%C3%A9thodologique.pdf",
+  "https://sophot.org/dossier_presse/le-pont-de-loyapock/?lang=en": "https://web.archive.org/web/20250612204859/https://sophot.org/dossier_presse/le-pont-de-loyapock/?lang=en",
+  "http://encarta.msn.com/encyclopedia_761571466/Amazon_(river).html": "https://web.archive.org/web/20091029000733/http://encarta.msn.com/encyclopedia_761571466/Amazon_(river).html",
+  "http://www.ebc.com.br/2012/12/niemeyer-e-joaquim-cardozo-uma-parceria-magica-entre-arquiteto-e-engenheiro": "https://web.archive.org/web/20200729193229/https://www.ebc.com.br/2012/12/niemeyer-e-joaquim-cardozo-uma-parceria-magica-entre-arquiteto-e-engenheiro",
+  "http://www.fba.org.au/wordpress/wp-content/uploads/2013/08/BeastsoftheBasin-FactFiles.pdf": "https://web.archive.org/web/20181024120237/http://www.fba.org.au:80/wordpress/wp-content/uploads/2013/08/BeastsoftheBasin-FactFiles.pdf",
+  "http://jelling.natmus.dk/en/about-jelling/the-rune-stones/harald-bluetooths-rune-stone": "https://web.archive.org/web/20240715045047/http://jelling.natmus.dk/en/about-jelling/the-rune-stones/harald-bluetooths-rune-stone/",
+  "http://www.nintendo.co.jp/n05/index.html": "https://web.archive.org/web/20160413060826/https://www.nintendo.co.jp/n05/index.html",
+  "http://news.cincinnati.com/apps/pbcs.dll/article?AID=/20080531/NEWS0104/805310357/1060/NEWS01": "https://web.archive.org/web/20120813161825/http://news.cincinnati.com/apps/pbcs.dll/article?AID=/20080531/NEWS0104/805310357/1060/NEWS01",
+  "https://curious.astro.cornell.edu/about-us/37-our-solar-system/the-moon/the-moon-and-the-earth/111-is-the-moon-moving-away-from-the-earth-when-was-this-discovered-intermediate": "https://web.archive.org/web/20230119044444/http://curious.astro.cornell.edu/about-us/37-our-solar-system/the-moon/the-moon-and-the-earth/111-is-the-moon-moving-away-from-the-earth-when-was-this-discovered-intermediate"
+ },
+ "Geography of Australia": {
+  "urls": [
+   "https://science.nasa.gov/moon/facts/"
+  ],
+  "note": "NASA: the Moon is about 3,475 km across"
+ },
+ "Fauna of New Zealand": {
+  "urls": [
+   "https://www.doc.govt.nz/nature/native-animals/bats-pekapeka/"
+  ]
+ },
+ "Project A119": {
+  "urls": [
+   "https://www.theguardian.com/science/2000/may/14/spaceexploration.theobserver"
+  ]
+ },
+ "Harold Holt": {
+  "urls": [
+   "https://www.nine.com.au/australia-news/harold-holt-an-extraordinary-life-in-australian-politics-20171216-p5w3ho.html"
+  ]
+ },
+ "Shannon number": {
+  "urls": [
+   "http://mathworld.wolfram.com/Chess.html"
+  ]
+ },
+ "National symbols of Scotland": {
+  "urls": [
+   "https://www.scotsman.com/lifestyle/why-is-the-unicorn-scotland-s-national-animal-1-3953188"
+  ]
+ },
+ "Anna Creek Station": {
+  "urls": [
+   "https://www.williamscattlecompany.com.au/",
+   "https://en.wikipedia.org/wiki/Israel"
+  ],
+  "note": "Wikipedia: Israel 22,072 km²"
+ },
+ "Coober Pedy": {
+  "urls": [
+   "https://books.google.com/books/about/Irrititja_the_Past.html?id=8YZGMwEACAAJ"
+  ]
+ },
+ "Ōkunoshima": {
+  "urls": [
+   "https://www.theguardian.com/world/2026/jan/02/japan-island-rabbit-okunoshima"
+  ]
+ },
+ "Centralia, Pennsylvania": {
+  "urls": [
+   "http://www.smithsonianmag.com/issues/2005/may/firehole.php"
+  ]
+ },
+ "Chess boxing": {
+  "urls": [
+   "https://www.espn.com/espn/eticket/story?page=chessboxing&redirected=true"
+  ]
+ },
+ "Marie Curie": {
+  "urls": [
+   "http://gizmodo.com/marie-curies-100-year-old-notebook-is-still-too-radioac-1615847891"
+  ]
+ },
+ "Boring, Oregon": {
+  "urls": [
+   "https://books.google.com/books?id=6d55DwAAQBAJ"
+  ]
+ },
+ "Venetia Burney": {
+  "urls": [
+   "https://www.telegraph.co.uk/news/obituaries/science-obituaries/5280426/Venetia-Phair.html"
+  ]
+ },
+ "List of countries by lowest point": {
+  "urls": [
+   "https://www.cia.gov/the-world-factbook/countries/lesotho/"
+  ],
+  "note": "CIA World Factbook: lowest point 1,400 m"
+ },
+ "Giethoorn": {
+  "urls": [
+   "https://www.winnipegfreepress.com/travel/venice-of-the-netherlands-a-scenic-delight-563433442.html"
+  ]
+ },
+ "Agatha Christie": {
+  "urls": [
+   "https://blog.perapalace.com/en/story-of-pera/agatha-christie-and-the-story-of-her-lost-11-days/",
+   "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie"
+  ]
+ }
+}

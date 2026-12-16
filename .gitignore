@@ -1,0 +1,6 @@
+# Wikipedia download cache of the content tools (36 MB, rebuilt by tools/content/verify.mjs)
+tools/content/cache/
+# Private notes and local settings
+.claude/
+Truedle Projektbeschreibung.md
+content-review.md

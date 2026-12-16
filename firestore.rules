@@ -1,0 +1,56 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // One document per player and day: days/2026-12-11/scores/<anonymous user id>
+    match /days/{day}/scores/{uid} {
+      allow read: if true;
+      allow create: if isOwner() && isOpen() && isValid(request.resource.data);
+      allow update: if isOwner() && isOpen() && isValid(request.resource.data)
+                    && isKept('atlas') && isKept('archive');
+      allow delete: if isOwner();
+
+      function isOwner() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+
+      // A day starts 14 hours early in the easternmost time zone. Late results may
+      // follow until the end of the next day in the westernmost one.
+      function isOpen() {
+        let part = day.split('-');
+        let start = timestamp.date(int(part[0]), int(part[1]), int(part[2]));
+        return day.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+          && request.time > start - duration.value(14, 'h')
+          && request.time < start + duration.value(60, 'h');
+      }
+
+      function isValid(data) {
+        return data.keys().hasOnly(['name', 'group', 'total', 'atlas', 'atlasMarks', 'archive', 'archiveMarks'])
+          && data.name is string && data.name.size() > 0 && data.name.size() <= 16
+          && data.group == ''
+          && ('atlas' in data || 'archive' in data)
+          && hasValidMode(data, 'atlas') && hasValidMode(data, 'archive')
+          && data.total == data.get('atlas', 0) + data.get('archive', 0);
+      }
+
+      // Marks say which of the five statements the player got right
+      function hasValidMode(data, mode) {
+        let marks = data.get(mode + 'Marks', null);
+        return marks == null
+          ? !(mode in data)
+          : marks is list && marks.size() == 5 && data[mode] == countRight(marks);
+      }
+
+      function countRight(marks) {
+        return (marks[0] ? 1 : 0) + (marks[1] ? 1 : 0) + (marks[2] ? 1 : 0) + (marks[3] ? 1 : 0) + (marks[4] ? 1 : 0);
+      }
+
+      // A result that was handed in once cannot be improved later
+      function isKept(mode) {
+        return !(mode in resource.data)
+          || request.resource.data.get(mode + 'Marks', null) == resource.data[mode + 'Marks'];
+      }
+    }
+  }
+}
