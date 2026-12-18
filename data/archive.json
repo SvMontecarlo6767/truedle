@@ -1670,5 +1670,675 @@
         ]
       }
     ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-30",
+    "caseNumber": 26,
+    "statements": [
+      {
+        "id": "archive-026-1",
+        "text": "An Australian bird can imitate the sound of a chainsaw.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Lyrebirds copy all kinds of sounds, including chainsaws and camera shutters.",
+        "funFact": "Males sing with their tails spread over their heads.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lyrebird",
+          "https://archive.org/details/handbookofbirdso0001unse/page/484"
+        ]
+      },
+      {
+        "id": "archive-026-2",
+        "text": "The first animals sent into space were mice.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "They were fruit flies, launched on a V-2 rocket in 1947.",
+        "funFact": "The flies came back alive.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Animals_in_space",
+          "https://arstechnica.com/science/2017/11/sixty-years-ago-the-first-creature-went-into-space-a-stray-moscow-dog/"
+        ]
+      },
+      {
+        "id": "archive-026-3",
+        "text": "Owls can turn their heads a full 360 degrees.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "They can turn them about 270 degrees.",
+        "funFact": "Owls cannot move their eyes.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Owl",
+          "International Science & Engineering Visualization Challenge: Posters & Graphics"
+        ]
+      },
+      {
+        "id": "archive-026-4",
+        "text": "In 1859, telegraphs kept working after being unplugged from their batteries.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "During the Carrington Event, a solar storm put so much current into the wires that operators sent messages without power.",
+        "funFact": "Northern lights were seen as far south as the Caribbean.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Carrington_Event",
+          "Storms from the Sun: The emerging science of space weather"
+        ]
+      },
+      {
+        "id": "archive-026-5",
+        "text": "Laika, the first dog in orbit, returned to Earth alive.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Laika died during the flight.",
+        "funFact": "The dogs Belka and Strelka later returned alive.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Laika",
+          "http://archive.rubicon-foundation.org/9288"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2026-12-31",
+    "caseNumber": 27,
+    "statements": [
+      {
+        "id": "archive-027-1",
+        "text": "In 1876, pieces of meat fell from the sky in Kentucky.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The “Kentucky meat shower” covered an area about 100 m by 50 m.",
+        "funFact": "One theory blames vultures throwing up.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kentucky_meat_shower",
+          "http://fultonhistory.com/Newspaper%2014/New%20York%20NY%20Herald/New%20York%20NY%20Herald%201876/New%20York%20NY%20Herald%201876%20-%200875.pdf"
+        ]
+      },
+      {
+        "id": "archive-027-2",
+        "text": "In 1859, the US and Britain nearly went to war over a pig.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "In the “Pig War”, the only victim was the pig, shot for eating potatoes.",
+        "funFact": "The two sides kept troops on the island for 12 years.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pig_War_(1859)",
+          "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
+        ]
+      },
+      {
+        "id": "archive-027-3",
+        "text": "A war between Britain and Spain was named after a sea captain’s cut-off nose.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It was his ear: the War of Jenkins’ Ear.",
+        "funFact": "Jenkins is said to have shown the ear to Parliament.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/War_of_Jenkins'_Ear",
+          "Book: Graboyes Hullar 2013, pp. 368–372"
+        ]
+      },
+      {
+        "id": "archive-027-4",
+        "text": "Scotland nearly went bankrupt trying to set up a colony in Canada.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The Darien scheme tried to found a colony in Panama.",
+        "funFact": "It helped lead to the union with England in 1707.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Darien_scheme",
+          "https://www.academia.edu/277924"
+        ]
+      },
+      {
+        "id": "archive-027-5",
+        "text": "In 1726, an English woman convinced doctors that she had given birth to rabbits.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Mary Toft’s hoax fooled several doctors, including a royal surgeon.",
+        "funFact": "She later confessed.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mary_Toft",
+          "https://www.theparisreview.org/blog/2016/07/05/an-extraordinary-delivery-of-rabbits/"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2027-01-01",
+    "caseNumber": 28,
+    "statements": [
+      {
+        "id": "archive-028-1",
+        "text": "The first known vending machine sold holy water.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Hero of Alexandria described a coin-operated machine in the 1st century.",
+        "funFact": "A coin pressed a lever that let water flow.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vending_machine",
+          "http://www.smithsonianmag.com/science-nature/old-world-high-tech-141284744/"
+        ]
+      },
+      {
+        "id": "archive-028-2",
+        "text": "Doctors once tasted patients’ urine to diagnose illness.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "In 1674, the doctor Thomas Willis noted that people with diabetes have sweet-tasting urine.",
+        "funFact": "The “mellitus” in diabetes mellitus means “honey-sweet”.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Uroscopy",
+          "https://www.britannica.com/science/diabetes-mellitus"
+        ]
+      },
+      {
+        "id": "archive-028-3",
+        "text": "Victorian men drank tea from special cups that kept their moustaches dry.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Moustache cups have a small ledge inside to protect the moustache.",
+        "funFact": "One in a Norwegian museum carries a rhyme about keeping your moustache straight.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Moustache_cup",
+          "http://www.atlasobscura.com/articles/mustache-cups"
+        ]
+      },
+      {
+        "id": "archive-028-4",
+        "text": "The microwave oven was invented after popcorn popped in a laboratory.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Percy Spencer noticed that radar equipment melted a chocolate bar in his pocket.",
+        "funFact": "The first microwave ovens were almost 1.8 m tall.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Microwave_oven",
+          "http://members.aol.com/spencerlab/history/readdig.htm"
+        ]
+      },
+      {
+        "id": "archive-028-5",
+        "text": "The Aztecs used cocoa beans as money.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Cacao beans served as a currency in Mesoamerica.",
+        "funFact": "There were even fake cocoa beans.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cocoa_bean",
+          "https://www.nature.com/articles/s41559-018-0697-x"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2027-01-02",
+    "caseNumber": 29,
+    "statements": [
+      {
+        "id": "archive-029-1",
+        "text": "Two girls fooled Charles Dickens with fake photos of fairies.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The Cottingley Fairies fooled Arthur Conan Doyle.",
+        "funFact": "The fairies were cut out of a children’s book.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cottingley_Fairies",
+          "Book: Smith 1997, p. 383"
+        ]
+      },
+      {
+        "id": "archive-029-2",
+        "text": "In 1957, the BBC fooled viewers with a report about spaghetti growing on trees.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Panorama’s April Fools’ report showed a Swiss family harvesting spaghetti.",
+        "funFact": "Viewers called to ask how to grow their own.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Spaghetti-tree_hoax",
+          "http://www.cnn.com/2009/US/04/01/april.fools.pranks/index.html"
+        ]
+      },
+      {
+        "id": "archive-029-3",
+        "text": "In medieval France, a dog was honoured as a saint.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Saint Guinefort was a greyhound. The Church tried to stop his cult.",
+        "funFact": "Mothers brought sick children to his grave.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Saint_Guinefort",
+          "https://centaur.reading.ac.uk/81816/8/REVISED%20REVISED%20ARTICLE%20Saint%20Guinefort.pdf"
+        ]
+      },
+      {
+        "id": "archive-029-4",
+        "text": "The word “muscle” comes from Latin for “little mouse”.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "A flexing muscle was thought to look like a mouse moving under the skin.",
+        "funFact": "Mussel comes from the same word.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Muscle",
+          "https://www.etymonline.com/word/muscle"
+        ]
+      },
+      {
+        "id": "archive-029-5",
+        "text": "A con man sold the Statue of Liberty for scrap metal.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Victor Lustig sold the Eiffel Tower, twice.",
+        "funFact": "He also sold a “money-printing box”.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Victor_Lustig",
+          "http://www.biography.com/people/victor-lustig-20657385"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2027-01-03",
+    "caseNumber": 30,
+    "statements": [
+      {
+        "id": "archive-030-1",
+        "text": "One kind of jellyfish can turn back into a baby.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Turritopsis dohrnii can return to an earlier stage of life, again and again.",
+        "funFact": "It is often called the immortal jellyfish.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
+          "Bi-directional conversion in Turritopsis nutricula (Hydrozoa)"
+        ]
+      },
+      {
+        "id": "archive-030-2",
+        "text": "Dolphins can sleep with one half of the brain at a time.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The other half stays awake to keep them breathing and watching.",
+        "funFact": "Some birds can do it too.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Unihemispheric_slow-wave_sleep",
+          "Unihemispheric sleep and asymmetrical sleep: Behavioral, neurophysiological, and functional perspectives"
+        ]
+      },
+      {
+        "id": "archive-030-3",
+        "text": "Adult elephants cannot jump.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "They always keep at least one foot on the ground.",
+        "funFact": "Elephants can swim well.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Elephant",
+          "Shoshani, pp. 69–70."
+        ]
+      },
+      {
+        "id": "archive-030-4",
+        "text": "The word “disaster” originally meant “bad weather”.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It means “bad star”: misfortune was blamed on the stars.",
+        "funFact": "It came into English from Italian and French.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Disaster",
+          "https://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.04.0057%3Aentry%3D%2316528"
+        ]
+      },
+      {
+        "id": "archive-030-5",
+        "text": "Saturn’s moon Titan has rivers and lakes of water.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "They are filled with liquid methane and ethane.",
+        "funFact": "Titan is the only moon with a thick atmosphere.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Titan_(moon)",
+          "https://planetary.org/news/2005/0121_Titan_Arizona_in_an_Icebox.html"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2027-01-04",
+    "caseNumber": 31,
+    "statements": [
+      {
+        "id": "archive-031-1",
+        "text": "The Statue of Liberty was first designed for the Panama Canal.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The sculptor had first proposed a similar statue for the Suez Canal in Egypt.",
+        "funFact": "It was a gift from France.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+          "Book: Harris 1985, pp. 7–9"
+        ]
+      },
+      {
+        "id": "archive-031-2",
+        "text": "Velcro was inspired by a bird’s feather.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was inspired by burrs that stuck to a dog’s fur.",
+        "funFact": "The name comes from the French words for velvet and hook.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Velcro",
+          "https://www.swissinfo.ch/eng/velcro_how-a-swiss-invention-hooked-the-world/5653568"
+        ]
+      },
+      {
+        "id": "archive-031-3",
+        "text": "The frisbee is named after a pie company.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Students threw empty pie tins from the Frisbie Pie Company.",
+        "funFact": "The name was changed slightly to avoid problems with the brand.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Frisbee",
+          "http://www.cnn.com/2010/US/02/12/frisbee.morrison.obit/?hpt=T2"
+        ]
+      },
+      {
+        "id": "archive-031-4",
+        "text": "The ice lolly was invented by a dairy company.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "It was invented by Frank Epperson, who was 11 years old.",
+        "funFact": "He left a drink with a stirring stick outside on a cold night.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Popsicle_(brand)",
+          "https://www.history.com/articles/frozen-history-the-story-of-the-popsicle"
+        ]
+      },
+      {
+        "id": "archive-031-5",
+        "text": "In the 1630s, a single tulip bulb could cost ten times a craftsman’s yearly wage.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "At the height of tulip mania, prices for rare bulbs exploded.",
+        "funFact": "The striped tulips were caused by a virus.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tulip_mania",
+          "Book: Nusteling 1985, pp. 114, 252, 254, 258"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2027-01-05",
+    "caseNumber": 32,
+    "statements": [
+      {
+        "id": "archive-032-1",
+        "text": "Nikola Tesla spent over $2,000 caring for an injured pigeon.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "He even built a device to support the white pigeon while she healed.",
+        "funFact": "He fed pigeons in New York every day.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nikola_Tesla",
+          "http://www.teslasociety.org/about.html"
+        ]
+      },
+      {
+        "id": "archive-032-2",
+        "text": "Ernest Hemingway survived three plane crashes in three days.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was two crashes, on two days in a row, in Africa in 1954.",
+        "funFact": "Some newspapers had already printed his obituary.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+          "Reynolds (2012), 550"
+        ]
+      },
+      {
+        "id": "archive-032-3",
+        "text": "Mozart had a pet starling that could sing a tune from one of his concertos.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "He wrote down the bird’s version, which was slightly off.",
+        "funFact": "He held a funeral for it when it died.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Common_starling",
+          "Cocker & Mabey (2005) pp. 429–436."
+        ]
+      },
+      {
+        "id": "archive-032-4",
+        "text": "A US president was sent a raccoon to eat for Thanksgiving and kept it as a pet.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Calvin Coolidge’s family named her Rebecca.",
+        "funFact": "She lived in the White House.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rebecca_(raccoon)",
+          "https://www.whitehousehistory.org/raccoons-at-the-white-house"
+        ]
+      },
+      {
+        "id": "archive-032-5",
+        "text": "The actress Hedy Lamarr helped invent radar.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "She co-invented a frequency-hopping system for guiding torpedoes.",
+        "funFact": "The idea is used in Wi-Fi and Bluetooth today.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+          "https://www.invent.org/inductees/hedy-lamarr"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2027-01-06",
+    "caseNumber": 33,
+    "statements": [
+      {
+        "id": "archive-033-1",
+        "text": "The children’s author Roald Dahl worked as a spy.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "During World War II, he worked for British intelligence in Washington.",
+        "funFact": "He was also a fighter pilot.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Roald_Dahl",
+          "https://www.bbc.co.uk/news/uk-wales-33408745"
+        ]
+      },
+      {
+        "id": "archive-033-2",
+        "text": "A beetle defends itself with a boiling-hot chemical spray.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The bombardier beetle sprays a liquid close to 100 °C.",
+        "funFact": "It can aim the spray in almost any direction.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bombardier_beetle",
+          "Biochemistry at 100°C: Explosive Secretory Discharge of Bombardier Beetles (Brachinus)"
+        ]
+      },
+      {
+        "id": "archive-033-3",
+        "text": "The famous TV chef Julia Child helped develop a shark repellent.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "She worked for the US spy service OSS during World War II.",
+        "funFact": "She only learned to cook properly after the war.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Julia_Child",
+          "https://www.history.com/news/julia-child-oss-spy-wwii-shark-repellent"
+        ]
+      },
+      {
+        "id": "archive-033-4",
+        "text": "The Titanic’s sister ship Britannic sank in a storm.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It hit a mine in the Aegean Sea in 1916.",
+        "funFact": "It was serving as a hospital ship.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/HMHS_Britannic",
+          "Book: Lynch 2012"
+        ]
+      },
+      {
+        "id": "archive-033-5",
+        "text": "Isaac Newton hunted counterfeiters.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "As head of the Royal Mint, he chased and prosecuted forgers of coins.",
+        "funFact": "Counterfeiting coins counted as high treason.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Isaac_Newton",
+          "Book: Westfall 1980, pp. 562"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2027-01-07",
+    "caseNumber": 34,
+    "statements": [
+      {
+        "id": "archive-034-1",
+        "text": "Neptune was spotted through a telescope before anyone predicted it.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was predicted with mathematics first, then found where Le Verrier said it would be.",
+        "funFact": "Galileo had seen it centuries earlier but thought it was a star.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Discovery_of_Neptune",
+          "http://www.ucl.ac.uk/sts/nk/neptune/chron.htm"
+        ]
+      },
+      {
+        "id": "archive-034-2",
+        "text": "As a young scientist, Sigmund Freud dissected hundreds of eels.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "He searched for their testicles, without success.",
+        "funFact": "How eels reproduce was a mystery for centuries.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sigmund_Freud",
+          "See \"past studies of eels\" and references therein."
+        ]
+      },
+      {
+        "id": "archive-034-3",
+        "text": "An ancient king took small doses of poison every day.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Mithridates VI hoped to become immune to poisoning.",
+        "funFact": "A legend says it later stopped him from poisoning himself.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mithridates_VI_Eupator",
+          "A History of Rome, LeGlay, et al. 100"
+        ]
+      },
+      {
+        "id": "archive-034-4",
+        "text": "The oldest known living land animal is a tortoise in the Galápagos.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Jonathan, born around 1832, lives on Saint Helena in the Atlantic.",
+        "funFact": "He is nearly blind and has lost his sense of smell.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jonathan_(tortoise)",
+          "https://www.foxnews.com/science/the-fascinating-sex-life-of-jonathan-the-185-year-old-giant-tortoise/"
+        ]
+      },
+      {
+        "id": "archive-034-5",
+        "text": "An Italian city kept a wooden bucket taken from its rival as a war trophy.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Modena took it from Bologna in the War of the Bucket of 1325.",
+        "funFact": "Legend says the bucket started the war, but it did not.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/War_of_the_Bucket",
+          "http://www.zappolino.it/battaglia.htm"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "archive",
+    "date": "2027-01-08",
+    "caseNumber": 35,
+    "statements": [
+      {
+        "id": "archive-035-1",
+        "text": "Jupiter has no rings.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It has faint rings made of dust.",
+        "funFact": "They were discovered by the Voyager 1 probe in 1979.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rings_of_Jupiter",
+          "The Jupiter System through the Eyes of Voyager 1"
+        ]
+      },
+      {
+        "id": "archive-035-2",
+        "text": "In 1969, a war broke out after a series of football matches.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The “Football War” between El Salvador and Honduras followed World Cup qualifiers.",
+        "funFact": "It lasted about 100 hours.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_War",
+          "https://www.bbc.com/news/world-latin-america-48673853"
+        ]
+      },
+      {
+        "id": "archive-035-3",
+        "text": "Some sharks glow in the dark.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Lantern sharks have light-producing organs on their bellies.",
+        "funFact": "The glow may hide their shadow from predators below.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Etmopteridae",
+          "FishBase family, family=Etmopteridae, month=February, year=2011"
+        ]
+      },
+      {
+        "id": "archive-035-4",
+        "text": "Cleopatra was the only ruler of her dynasty known to have learned Egyptian.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Her family was Greek and spoke Greek, even after ruling Egypt for about 300 years.",
+        "funFact": "She is said to have spoken several languages.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cleopatra",
+          "https://www.britannica.com/biography/Cleopatra-queen-of-Egypt"
+        ]
+      },
+      {
+        "id": "archive-035-5",
+        "text": "Sea otters have a pocket of skin where they keep a favourite rock.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The pouch under each forearm stores food and a rock to crack shells.",
+        "funFact": "They hold hands while sleeping so they do not drift apart.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sea_otter",
+          "Marine Mammals of Eastern North Pacific and Arctic Waters"
+        ]
+      }
+    ]
   }
 ]

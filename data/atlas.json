@@ -1676,5 +1676,673 @@
         ]
       }
     ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-30",
+    "caseNumber": 26,
+    "statements": [
+      {
+        "id": "atlas-026-1",
+        "text": "Tristan da Cunha, the most remote inhabited island, has a small airport.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "There is no airstrip. The island can only be reached by ship, a journey of about six days.",
+        "funFact": "About 250 people live there.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+          "https://www.lonelyplanet.com/articles/tristan-da-cunha-a-journey-to-the-centre-of-the-ocean"
+        ]
+      },
+      {
+        "id": "atlas-026-2",
+        "text": "Animals that die in a lake in Tanzania turn into stone-like statues.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Lake Natron’s salty, alkaline water calcifies and preserves their bodies.",
+        "funFact": "Flamingos breed there because few predators can reach them.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lake_Natron",
+          "https://www.smithsonianmag.com/science-nature/this-alkaline-african-lake-turns-animals-into-stone-445359/"
+        ]
+      },
+      {
+        "id": "atlas-026-3",
+        "text": "The cliff with the greatest vertical drop on Earth is in Norway.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Mount Thor, with a sheer drop of about 1,250 m, is on Baffin Island in Canada.",
+        "funFact": "The cliff even leans outwards, beyond vertical.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mount_Thor",
+          "http://www.dailygalaxy.com/my_weblog/2010/03/mount-thor-the-greatest-vertical-drop-on-earth.html"
+        ]
+      },
+      {
+        "id": "atlas-026-4",
+        "text": "Finland once built a lighthouse in Sweden by mistake.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "On the tiny island of Märket, the border was later redrawn in a zigzag so the lighthouse is in Finland.",
+        "funFact": "The island is shared by the two countries.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/M%C3%A4rket",
+          "https://web.archive.org/web/20171027125620/http://www.bsis.org/Dokument/1998-2%20Market.pdf"
+        ]
+      },
+      {
+        "id": "atlas-026-5",
+        "text": "A Norwegian town gets winter sunshine from giant mirrors on the mountain above it.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Rjukan lies in a deep valley. Since 2013, mirrors reflect sunlight onto the town square.",
+        "funFact": "Without them, the town gets no direct sun for about half the year.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rjukan",
+          "https://www.nettavisen.no/nyheter/solspeilet-pa-rjukan-er-tilbake-speilsola-treffer-torget-igjen/g/5-95-2027896. Nettavi"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2026-12-31",
+    "caseNumber": 27,
+    "statements": [
+      {
+        "id": "atlas-027-1",
+        "text": "In a town on Svalbard, the dead are not buried there.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "In Longyearbyen, bodies do not decompose in the permafrost, so burials stopped.",
+        "funFact": "It is one of the northernmost towns in the world.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Longyearbyen",
+          "http://news.bbc.co.uk/2/hi/programmes/from_our_own_correspondent/7501691.stm"
+        ]
+      },
+      {
+        "id": "atlas-027-2",
+        "text": "The Soviet Union drilled through the Earth’s crust into the mantle.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The Kola Superdeep Borehole reached about 12 km, only about a third of the way through the crust.",
+        "funFact": "Drilling went on for about 20 years.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+          "http://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-whats-deepest-hole-ever-dug-180954349"
+        ]
+      },
+      {
+        "id": "atlas-027-3",
+        "text": "One US state flag is shaped like a swallowtail, not a rectangle.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Ohio’s flag is a swallowtail pennant, called a burgee.",
+        "funFact": "There are official instructions for folding it.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flag_of_Ohio",
+          "https://www.sos.state.oh.us/profile-ohio/things/state-flag-of-ohio/"
+        ]
+      },
+      {
+        "id": "atlas-027-4",
+        "text": "Switzerland has the only square national flag.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "Vatican City’s flag is square too.",
+        "funFact": "Nepal’s flag is not even a rectangle.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flag_of_Switzerland",
+          "https://www.amtsdruckschriften.bar.admin.ch/viewOrigDoc.do?id=10014584"
+        ]
+      },
+      {
+        "id": "atlas-027-5",
+        "text": "From 1977 to 2011, Libya’s flag was plain red, with no symbol on it.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was plain green.",
+        "funFact": "It was the only national flag of a single colour.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Flag_of_Libya",
+          "https://libyaeconomicreview.com/libya-flag-history-what-the-flag-looked-like-before-2011/"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2027-01-01",
+    "caseNumber": 28,
+    "statements": [
+      {
+        "id": "atlas-028-1",
+        "text": "Japan’s abandoned “Battleship Island” was a prison island.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "Hashima was a coal mining island, once one of the most crowded places on Earth.",
+        "funFact": "It appeared in a James Bond film.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hashima_Island",
+          "https://japannews.yomiuri.co.jp/society/general-news/20230915-136755/"
+        ]
+      },
+      {
+        "id": "atlas-028-2",
+        "text": "The British navy once listed an island in the Atlantic as a ship.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Ascension Island was run as HMS Ascension, a so-called stone frigate.",
+        "funFact": "Green turtles nest on its beaches.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ascension_Island",
+          "https://www.ascension.gov.ac/section/history"
+        ]
+      },
+      {
+        "id": "atlas-028-3",
+        "text": "A town in Croatia has only about 30 residents.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Hum calls itself the smallest town in the world.",
+        "funFact": "It lies on a hilltop in Istria.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hum,_Croatia",
+          "https://mybestplace.com/en/article/hum-the-worlds-smallest-town"
+        ]
+      },
+      {
+        "id": "atlas-028-4",
+        "text": "People of any nationality can live and work on Svalbard without a visa.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The Svalbard Treaty gives citizens of its signatory countries equal rights there.",
+        "funFact": "Svalbard is about 1,000 km from the North Pole.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Svalbard",
+          "http://www.sysselmannen.no/en/visas-and-immigration/"
+        ]
+      },
+      {
+        "id": "atlas-028-5",
+        "text": "France’s longest land border is with Brazil.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "French Guiana, an overseas part of France, borders Brazil for about 730 km.",
+        "funFact": "A bridge between them took years to open after it was built.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Brazil%E2%80%93France_border",
+          "https://web.archive.org/web/20250612204859/https://sophot.org/dossier_presse/le-pont-de-loyapock/?lang=en"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2027-01-02",
+    "caseNumber": 29,
+    "statements": [
+      {
+        "id": "atlas-029-1",
+        "text": "The deepest river in the world is in Africa.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Parts of the Congo River are more than 220 m deep.",
+        "funFact": "It crosses the equator twice.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Congo_River",
+          "https://hydroacoustics.usgs.gov/publications/Measurements4LowerCongo-6.pdf"
+        ]
+      },
+      {
+        "id": "atlas-029-2",
+        "text": "In Brazil, two rivers flow side by side without mixing for about 600 km.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "At the Meeting of Waters they stay apart for about 6 km.",
+        "funFact": "One river is dark, the other sandy-coloured.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Meeting_of_Waters",
+          "http://www.visitbrasil.com/attractions/meeting-of-waters.html"
+        ]
+      },
+      {
+        "id": "atlas-029-3",
+        "text": "Some valleys in Antarctica are almost completely free of snow and ice.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The McMurdo Dry Valleys are kept dry by strong winds that pull moisture away.",
+        "funFact": "NASA studies them because they resemble Mars.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys",
+          "http://antarcticsun.usap.gov/science/contenthandler.cfm?id=1283"
+        ]
+      },
+      {
+        "id": "atlas-029-4",
+        "text": "Brazil bans the public from an island because it is full of deadly snakes.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Ilha da Queimada Grande is home to the golden lancehead viper, found nowhere else.",
+        "funFact": "The snakes feed on migrating birds.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ilha_da_Queimada_Grande",
+          "A First Estimate of the Population Size of the Critically Endangered Lancehead, Bothrops insularis"
+        ]
+      },
+      {
+        "id": "atlas-029-5",
+        "text": "A lake in Canada full of colourful spots is sacred to the Māori.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "Spotted Lake is sacred to the Syilx (Okanagan) people.",
+        "funFact": "The spots appear when water evaporates in summer and leaves minerals behind.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Spotted_Lake",
+          "https://books.google.com/books?id=KG0otwAACAAJ"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2027-01-03",
+    "caseNumber": 30,
+    "statements": [
+      {
+        "id": "atlas-030-1",
+        "text": "An Australian asbestos-mining town is still home to about 1,000 people.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Wittenoom was closed down because of asbestos. Its last residents have left.",
+        "funFact": "Its name was removed from official maps.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wittenoom,_Western_Australia",
+          "https://www.ausstats.abs.gov.au/ausstats/free.nsf/0/E9031BF823C21441CA2578790019D3B9/$File/1961%20Census%20-%20Volume%20V%20-%20Part%20V%20WESTERN%20AUSTRALIA%20Population%20and%20Dwellings%20in%20Localities.pdf"
+        ]
+      },
+      {
+        "id": "atlas-030-2",
+        "text": "A burning crater in Turkmenistan was set alight by a meteorite.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Darvaza is thought to have been set on fire by geologists to burn off natural gas.",
+        "funFact": "It is nicknamed the “Gates of Hell”.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+          "https://www.bbc.com/reel/video/p08vxl52/how-the-soviets-accidentally-discovered-the-gates-of-hell-"
+        ]
+      },
+      {
+        "id": "atlas-030-3",
+        "text": "Feudalism lasted in one corner of Europe until 2008.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Sark, one of the Channel Islands, held its first democratic elections in 2008.",
+        "funFact": "Cars are banned on Sark. People use tractors, bikes and horses.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sark",
+          "https://www.gov.uk/government/news/ministerial-appointments-5-september-2025"
+        ]
+      },
+      {
+        "id": "atlas-030-4",
+        "text": "There is a theatre where the audience sits in the USA and the stage is in Canada.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "The border runs right through the Haskell Free Library and Opera House.",
+        "funFact": "A black line on the floor marks the border.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Haskell_Free_Library_and_Opera_House",
+          "http://www.clui.org/section/united-divide-a-linear-portrait-usacanada-border-2"
+        ]
+      },
+      {
+        "id": "atlas-030-5",
+        "text": "Japan’s most sacred shrine is torn down and rebuilt every 20 years.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "The Ise Grand Shrine has been rebuilt this way for over 1,000 years.",
+        "funFact": "The old wood is reused at other shrines.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ise_Grand_Shrine",
+          "https://www.dir.co.jp/report/column/20160406_010798.html"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2027-01-04",
+    "caseNumber": 31,
+    "statements": [
+      {
+        "id": "atlas-031-1",
+        "text": "Foreigners need special permission to visit a Russian city of about 175,000 people.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Norilsk is a closed city because of its nickel and metal industry.",
+        "funFact": "It is one of the northernmost cities in the world.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Norilsk",
+          "https://rosstat.gov.ru/storage/mediabank/%D0%A1hisl_MO_01-01-2024.xlsx"
+        ]
+      },
+      {
+        "id": "atlas-031-2",
+        "text": "A volcano in Antarctica spits out tiny crystals of gold.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Mount Erebus releases gold dust in its gas.",
+        "funFact": "It has one of the few long-lasting lava lakes on Earth.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mount_Erebus",
+          "Emission of elemental gold particles from Mount Erebus, Ross Island, Antarctica"
+        ]
+      },
+      {
+        "id": "atlas-031-3",
+        "text": "Antarctica has a post office.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Port Lockroy, a former British base, runs a post office in the summer.",
+        "funFact": "It also has a small museum and a colony of penguins.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Port_Lockroy",
+          "https://www.bbc.co.uk/news/uk-england-hampshire-63125638"
+        ]
+      },
+      {
+        "id": "atlas-031-4",
+        "text": "Lake Vostok, under the Antarctic ice, is frozen solid.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "It is a lake of liquid water under about 4 km of ice.",
+        "funFact": "It has been cut off from the surface for millions of years.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lake_Vostok",
+          "http://news.discovery.com/earth/lake-vostok-antarctica-environment-110209.html"
+        ]
+      },
+      {
+        "id": "atlas-031-5",
+        "text": "No mosquito has ever been found in Iceland.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "For a long time Iceland had none, but a few were found in 2025.",
+        "funFact": "Antarctica still has no mosquitoes.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mosquito",
+          "https://www.theguardian.com/environment/2025/oct/21/mosquitoes-found-iceland-first-time-climate-crisis-warms-country"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2027-01-05",
+    "caseNumber": 32,
+    "statements": [
+      {
+        "id": "atlas-032-1",
+        "text": "Hong Kong’s Kowloon Walled City still stands as a museum.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It was demolished in the 1990s. A park stands there now.",
+        "funFact": "About 33,000 people lived on less than 3 hectares.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kowloon_Walled_City"
+        ]
+      },
+      {
+        "id": "atlas-032-2",
+        "text": "Campione d’Italia is a Swiss town surrounded by Italy.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "It is the other way round: an Italian town surrounded by Switzerland.",
+        "funFact": "It is known for its casino.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Campione_d'Italia",
+          "https://demo.istat.it/app/?i=POS&l=en"
+        ]
+      },
+      {
+        "id": "atlas-032-3",
+        "text": "Until 2015, India had an enclave inside a Bangladeshi enclave inside an Indian enclave.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Dahala Khagrabari was the only third-order enclave in the world.",
+        "funFact": "India and Bangladesh swapped their enclaves in 2015.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/India%E2%80%93Bangladesh_enclaves",
+          "https://books.google.com/books?id=tNiTNAAACAAJ&q=Waiting+for+the+Esquimo:+an+historical+and+documentary+study+of+the+Cooch+Behar+enclaves+of+India+and+Bangladesh"
+        ]
+      },
+      {
+        "id": "atlas-032-4",
+        "text": "The name “Faroe Islands” probably means “sheep islands”.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "It comes from the Old Norse word for sheep.",
+        "funFact": "The islands belong to Denmark but are self-governing.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Faroe_Islands",
+          "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014111908018"
+        ]
+      },
+      {
+        "id": "atlas-032-5",
+        "text": "A German town pays with Swiss francs.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Büsingen am Hochrhein is surrounded by Switzerland and uses the Swiss franc.",
+        "funFact": "It has both German and Swiss postcodes.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/B%C3%BCsingen_am_Hochrhein",
+          "https://www.swissinfo.ch/eng/buesingen-stands-out--surrounded-by-switzerland/6371022"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2027-01-06",
+    "caseNumber": 33,
+    "statements": [
+      {
+        "id": "atlas-033-1",
+        "text": "Japan has a train station with no exit.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Seiryu Miharashi Station has no way out. It is only for looking at the view.",
+        "funFact": "Passengers must take the next train to leave.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Seiryu_Miharashi_Station",
+          "https://www.yomiuri.co.jp/hobby/travel/20210927-OYT8T50035/"
+        ]
+      },
+      {
+        "id": "atlas-033-2",
+        "text": "The lagoons between the dunes of a Brazilian desert are filled by the sea.",
+        "answer": false,
+        "difficulty": 1,
+        "reveal": "In Lençóis Maranhenses, they are filled by rainwater.",
+        "funFact": "Some fish survive the dry season by burrowing into the wet mud.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "https://www.nationalgeographic.com/magazine/2010/07/brazil-dunes/"
+        ]
+      },
+      {
+        "id": "atlas-033-3",
+        "text": "In Morocco, goats climb into trees to eat.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "They climb argan trees to eat the fruit.",
+        "funFact": "Argan oil comes from the kernels.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Argania",
+          "https://doi.org/10.1080/08941920490430205"
+        ]
+      },
+      {
+        "id": "atlas-033-4",
+        "text": "Measured by average temperature over the year, the hottest place on Earth is in Ethiopia.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "It is the Danakil Depression, where the settlement of Dallol lies.",
+        "funFact": "Its hot springs are yellow, green and orange.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Danakil_Depression",
+          "http://astrobiology.com/2016/04/hydrothermal-systems-show-spectrum-of-extreme-life-on-earth.html"
+        ]
+      },
+      {
+        "id": "atlas-033-5",
+        "text": "Mars rovers are tested in a desert in Chile.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Parts of the Atacama are so dry they are used to test equipment for Mars.",
+        "funFact": "It is one of the driest places on Earth.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Atacama_Desert",
+          "Climatological observations and predicted sublimation rates at Lake Hoare, Antarctica"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2027-01-07",
+    "caseNumber": 34,
+    "statements": [
+      {
+        "id": "atlas-034-1",
+        "text": "A capital city holds the world record for the most white marble buildings.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Ashgabat, the capital of Turkmenistan, entered Guinness World Records for it in 2013.",
+        "funFact": "Black cars were at times banned there.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ashgabat",
+          "https://turkmenistan.gov.tm/en/post/84019/ashgabat-celebrates-city-day"
+        ]
+      },
+      {
+        "id": "atlas-034-2",
+        "text": "The Sargasso Sea is completely surrounded by land.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It is the only sea with no land around it. Ocean currents form its borders.",
+        "funFact": "Eels from Europe and America travel there to spawn.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sargasso_Sea",
+          "https://books.google.com/books?id=0JkKOFIj5pgC&pg=PA47"
+        ]
+      },
+      {
+        "id": "atlas-034-3",
+        "text": "Malta has no permanent rivers or lakes.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Its water comes from rain, groundwater and desalination.",
+        "funFact": "It is one of the most densely populated countries in Europe.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Malta",
+          "https://era.org.mt/topic/maltas-waters/"
+        ]
+      },
+      {
+        "id": "atlas-034-4",
+        "text": "A Welsh village’s 58-letter name was given to it by Druids.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "The long name was invented in the 1860s to attract visitors.",
+        "funFact": "Its train station sign is a tourist attraction.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Llanfairpwllgwyngyll",
+          "[[Encyclopaedia of Wales"
+        ]
+      },
+      {
+        "id": "atlas-034-5",
+        "text": "Most of the giant statues on Easter Island face the sea.",
+        "answer": false,
+        "difficulty": 3,
+        "reveal": "Most of them face inland, towards the villages.",
+        "funFact": "They are called moai.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Moai",
+          "The Statues That Walked: Unraveling the Mystery of Easter Island"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "atlas",
+    "date": "2027-01-08",
+    "caseNumber": 35,
+    "statements": [
+      {
+        "id": "atlas-035-1",
+        "text": "The world’s highest waterfall is named after an American pilot.",
+        "answer": true,
+        "difficulty": 2,
+        "reveal": "Angel Falls is named after Jimmie Angel, who flew over it in 1933.",
+        "funFact": "In the local language it is called Kerepakupai Merú.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Angel_Falls",
+          "https://books.google.com/books?id=wigDAAAAMBAJ&q=%22plane+pilot+sights+highest+waterfall+in+world%22&pg=PA37"
+        ]
+      },
+      {
+        "id": "atlas-035-2",
+        "text": "A lake in Senegal is pink.",
+        "answer": true,
+        "difficulty": 3,
+        "reveal": "Lake Retba gets its colour from algae that thrive in its very salty water.",
+        "funFact": "Workers collect salt from it by hand.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lake_Retba",
+          "https://www.france24.com/en/live-news/20250325-back-in-the-pink-senegal-salt-lake-gets-its-colour-back"
+        ]
+      },
+      {
+        "id": "atlas-035-3",
+        "text": "One of the wettest places on Earth is a village in India.",
+        "answer": true,
+        "difficulty": 1,
+        "reveal": "Mawsynram gets about 11,000 mm of rain a year.",
+        "funFact": "Locals use full-body umbrellas made of bamboo and leaves.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mawsynram",
+          "http://wmo.asu.edu/#global"
+        ]
+      },
+      {
+        "id": "atlas-035-4",
+        "text": "The cave Hang Sơn Đoòng in Vietnam is the deepest cave in the world.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "It is the largest cave passage in the world, not the deepest.",
+        "funFact": "It has its own jungle and clouds inside.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng",
+          "https://www.smithsonianmag.com/travel/biggest-longest-five-amazing-caves-visit-180952892/"
+        ]
+      },
+      {
+        "id": "atlas-035-5",
+        "text": "Australia’s largest lake fills up with water every summer.",
+        "answer": false,
+        "difficulty": 2,
+        "reveal": "Kati Thanda–Lake Eyre is usually dry. It fills completely only a few times a century.",
+        "funFact": "It lies about 15 m below sea level.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kati_Thanda%E2%80%93Lake_Eyre"
+        ]
+      }
+    ]
   }
 ]

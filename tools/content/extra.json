@@ -226,10 +226,8 @@
  },
  "Cleopatra": {
   "urls": [
-   "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
-   "https://en.wikipedia.org/wiki/Apollo_11"
-  ],
-  "note": "Great Pyramid: 26th century BC; Cleopatra’s reign: 51–30 BC; Moon landing: 1969"
+   "https://www.britannica.com/biography/Cleopatra-queen-of-Egypt"
+  ]
  },
  "Fax": {
   "urls": [
@@ -360,6 +358,21 @@
   "urls": [
    "https://blog.perapalace.com/en/story-of-pera/agatha-christie-and-the-story-of-her-lost-11-days/",
    "https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie"
+  ]
+ },
+ "Pig War (1859)": {
+  "urls": [
+   "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
+  ]
+ },
+ "Muscle": {
+  "urls": [
+   "https://www.etymonline.com/word/muscle"
+  ]
+ },
+ "Uroscopy": {
+  "urls": [
+   "https://www.britannica.com/science/diabetes-mellitus"
   ]
  }
 }
